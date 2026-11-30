@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T16:59:30.503217+00:00",
-  "total_jobs": 785,
+  "generated_at": "2026-11-30T21:09:21.431510+00:00",
+  "total_jobs": 807,
   "total_companies": 90,
   "companies_with_jobs": 52,
   "failed_companies": [
@@ -62,6 +62,10 @@
     },
     {
       "name": "Prox",
+      "reason": "no jobs page found"
+    },
+    {
+      "name": "Sibli",
       "reason": "no jobs page found"
     },
     {
@@ -1493,6 +1497,14 @@
     {
       "title": "Senior Applied ML/AI Scientist - Search",
       "department": "Algorithms & Data",
+      "location": "Kitchener-Waterloo, ON; Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8618151002?gh_jid=8618151002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Senior Applied ML/AI Scientist - Search",
+      "department": "Algorithms & Data",
       "location": "New York City, NY; San Francisco, CA",
       "url": "https://boards.greenhouse.io/faire/jobs/8660923002?gh_jid=8660923002",
       "company": "Faire",
@@ -1503,14 +1515,6 @@
       "department": "Algorithms & Data",
       "location": "New York City, NY; San Francisco, CA",
       "url": "https://boards.greenhouse.io/faire/jobs/8618124002?gh_jid=8618124002",
-      "company": "Faire",
-      "company_website": "https://www.faire.com"
-    },
-    {
-      "title": "Senior Applied ML/AI Scientist - Search",
-      "department": "Algorithms & Data",
-      "location": "Kitchener-Waterloo, ON; Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8618151002?gh_jid=8618151002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1597,16 +1601,16 @@
     {
       "title": "Senior Software Engineer - Product Security",
       "department": "Engineering",
-      "location": "Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8899843002?gh_jid=8899843002",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8959089002?gh_jid=8959089002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
       "title": "Senior Software Engineer - Product Security",
       "department": "Engineering",
-      "location": "San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8959089002?gh_jid=8959089002",
+      "location": "Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8899843002?gh_jid=8899843002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1727,6 +1731,22 @@
       "department": "Product",
       "location": "New York City, NY; San Francisco, CA",
       "url": "https://boards.greenhouse.io/faire/jobs/8829614002?gh_jid=8829614002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Staff Software Engineer - Product Security",
+      "department": "Engineering",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Staff Software Engineer - Product Security",
+      "department": "Engineering",
+      "location": "Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1939,14 +1959,6 @@
       "company_website": "https://www.glossgenius.com"
     },
     {
-      "title": "Customer Support Expert",
-      "department": "Customer Experience",
-      "location": "USA",
-      "url": "https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee",
-      "company": "Genius AI",
-      "company_website": "https://www.glossgenius.com"
-    },
-    {
       "title": "Engineering Manager, Platform",
       "department": "Engineering",
       "location": "NYC",
@@ -1983,14 +1995,6 @@
       "department": "Creative",
       "location": "NYC",
       "url": "https://jobs.ashbyhq.com/geniusai/263517c1-cda0-4bba-a868-c99e32dfa0ff",
-      "company": "Genius AI",
-      "company_website": "https://www.glossgenius.com"
-    },
-    {
-      "title": "Software Engineer Intern Winter 2026-2027",
-      "department": "Engineering",
-      "location": "NYC",
-      "url": "https://jobs.ashbyhq.com/geniusai/96ebddc5-6ed4-4e68-813b-55d44c315b27",
       "company": "Genius AI",
       "company_website": "https://www.glossgenius.com"
     },
@@ -2509,14 +2513,6 @@
     {
       "title": "Strategic Projects Lead, Coding",
       "department": "General",
-      "location": "Strategic Projects Lead, Coding, HAI Delivery Ops, San Francisco, CA; New York, NY",
-      "url": "https://jobs.ashbyhq.com/handshake/32793d99-af94-4966-bdb9-ab6866254e5b",
-      "company": "Handshake",
-      "company_website": "https://joinhandshake.com"
-    },
-    {
-      "title": "Strategic Projects Lead, Coding",
-      "department": "General",
       "location": "Strategic Projects Lead, Coding, HAI Delivery Ops, India",
       "url": "https://jobs.ashbyhq.com/handshake/1f996bb7-53b5-4150-be1e-4bdf183b83dc",
       "company": "Handshake",
@@ -2822,7 +2818,7 @@
       "title": "Field Operations Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4701137006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2830,7 +2826,7 @@
       "title": "Field Operations Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4701137006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2931,14 +2927,6 @@
       "company_website": "https://www.instawork.com"
     },
     {
-      "title": "IT Generalist, Contract",
-      "department": "Information Technology",
-      "location": "San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4652827006",
-      "company": "Instawork",
-      "company_website": "https://www.instawork.com"
-    },
-    {
       "title": "IT Intern \u2013 Gadget & Tech Support Operations",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
@@ -2981,8 +2969,8 @@
     {
       "title": "Product Operations Analyst",
       "department": "Product Operations",
-      "location": "San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4583589006",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4350762006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2997,8 +2985,8 @@
     {
       "title": "Product Operations Analyst",
       "department": "Product Operations",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4350762006",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4583589006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -3095,14 +3083,6 @@
       "department": "Engineering",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4658858006",
-      "company": "Instawork",
-      "company_website": "https://www.instawork.com"
-    },
-    {
-      "title": "Strategic Projects Lead",
-      "department": "Robotics",
-      "location": "San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4620751006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -3451,6 +3431,14 @@
       "company_website": "https://www.justworks.com"
     },
     {
+      "title": "Manager, Channel Partnerships",
+      "department": "Sales",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8415111?gh_jid=8415111",
+      "company": "JustWorks",
+      "company_website": "https://www.justworks.com"
+    },
+    {
       "title": "Manager, Customer Onboarding",
       "department": "Customer Success",
       "location": "New York, New York",
@@ -3479,14 +3467,6 @@
       "department": "Customer Success, International Products",
       "location": "Mexico City, Mexico",
       "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
-      "company": "JustWorks",
-      "company_website": "https://www.justworks.com"
-    },
-    {
-      "title": "Manager, Medical Benefit Operations",
-      "department": "Operations, Benefits",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8221081?gh_jid=8221081",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3527,14 +3507,6 @@
       "department": "Corporate & Finance",
       "location": "New York, New York",
       "url": "https://boards.greenhouse.io/justworks/jobs/8346227?gh_jid=8346227",
-      "company": "JustWorks",
-      "company_website": "https://www.justworks.com"
-    },
-    {
-      "title": "Operations & Verifications Coordinator",
-      "department": "Operations, Payments & Tax",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8197702?gh_jid=8197702",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -4291,6 +4263,14 @@
       "company_website": "https://www.overflow.co"
     },
     {
+      "title": "Engineering Manager, Digital Payments",
+      "department": "Engineering",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/overflow/cc7bcc83-3533-442f-8bf1-bf1559191bb6",
+      "company": "Overflow",
+      "company_website": "https://www.overflow.co"
+    },
+    {
       "title": "Senior Software Engineer, Backend",
       "department": "Engineering, Product, and Design",
       "location": "Remote",
@@ -4375,6 +4355,14 @@
       "department": "Engineering, Product, and Design",
       "location": "Remote - United States",
       "url": "https://jobs.ashbyhq.com/owner/03e2288e-b2dc-4430-ac02-af1731630c93",
+      "company": "Owner",
+      "company_website": "https://www.owner.com"
+    },
+    {
+      "title": "Creative Director, Performance Marketing",
+      "department": "Marketing & Media",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/owner/f90e954d-ae4f-4c1a-bff7-dc2293c4d081",
       "company": "Owner",
       "company_website": "https://www.owner.com"
     },
@@ -5123,10 +5111,130 @@
       "company_website": "https://www.usestable.com"
     },
     {
-      "title": "General ManagerStore ManagementFremont, CA$103k\u2013$126k/yrFull-time6 days ago",
+      "title": "Assistant General ManagerStore ManagementBurlingame, CA$93k\u2013$105k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/assistant-general-manager-14",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "CA1 - General ManagerStore ManagementBurlingame, CA$105k\u2013$145k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/ca1-general-manager-2",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementBurlingame, CA$108k\u2013$132k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-burlingame-ca",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "Assistant General ManagerStore ManagementCupertino, CA$79k\u2013$96k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/assistant-general-manager-cupertino-ca",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementCupertino, CA$105k\u2013$130.0k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-16",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementFairfield, CA$87k\u2013$106k/yrFull-timeabout 1 month ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-21",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementFremont, CA$103k\u2013$126k/yrFull-time7 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-28",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "Assistant General ManagerStore ManagementIrvine, CA$70k\u2013$80k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/assistant-general-manager-13",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementIrvine, CA$80k\u2013$90k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-11",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementKeller, TX$79k\u2013$96k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-10",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "Assistant General ManagerStore ManagementPasadena, CA$70k\u2013$80k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/assistant-general-manager-16",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementPasadena, CA$80k\u2013$90k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-13",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementRichardson, TX$79k\u2013$96k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-15",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "Assistant General ManagerStore ManagementRoseville, CA$82k\u2013$102k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/assistant-general-manager-15",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementRoseville, CA$103k\u2013$135k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-12",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "Assistant General ManagerStore ManagementSan Diego, CA$70k\u2013$80k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/assistant-general-manager-17",
       "company": "Stress-Free Auto Care",
       "company_website": "https://www.stressfree.com"
     },
@@ -5139,10 +5247,66 @@
       "company_website": "https://www.stressfree.com"
     },
     {
+      "title": "General ManagerStore ManagementSan Diego, CA$80k\u2013$90k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-14",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
       "title": "Operations Program ManagerPeople OperationsSan Jose, CA$100k\u2013$120k/yrFull-timeabout 1 month ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/operations-program-manager-6",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "Assistant General ManagerStore ManagementUnion City, CA$77k\u2013$94k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/assistant-general-manager-union-city-ca",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementUnion City, CA$103k\u2013$126k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-union-city-ca",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "Assistant General ManagerStore ManagementVacaville, CA$75k\u2013$92k/yrFull-time17 days ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/assistant-general-manager-vacaville-ca",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementVacaville, CA$87k\u2013$106k/yrFull-time17 days ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-vacaville-ca",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "Assistant General ManagerStore ManagementWalnut Creek, CA$77k\u2013$94k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/assistant-general-manager-walnut-creek-ca",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementWalnut Creek, CA$103k\u2013$126k/yrFull-timeabout 2 months ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-walnut-creek-ca",
       "company": "Stress-Free Auto Care",
       "company_website": "https://www.stressfree.com"
     },
@@ -5691,10 +5855,26 @@
       "company_website": "https://superhuman.com"
     },
     {
+      "title": "Software Engineer, Backend - GPTZero (Toronto)",
+      "department": "Engineering, Product, Design, and Marketing",
+      "location": "Hub - Toronto",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/040989ba-8572-4cac-bfb2-8c47f2813dac",
+      "company": "Superhuman",
+      "company_website": "https://superhuman.com"
+    },
+    {
       "title": "Commercial Legal Intern (New York)",
       "department": "G&A",
       "location": "Hub - New York",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/27e71e6d-71a3-439d-8c1a-d918f6fb4917",
+      "company": "Superhuman",
+      "company_website": "https://superhuman.com"
+    },
+    {
+      "title": "Software Engineer, Backend - GPTZero (NYC)",
+      "department": "Engineering, Product, Design, and Marketing",
+      "location": "Hub - New York",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/83e68366-1ffe-401e-a494-c8ee4802e0bf",
       "company": "Superhuman",
       "company_website": "https://superhuman.com"
     },
