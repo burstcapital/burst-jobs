@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T10:08:33.996542+00:00",
-  "total_jobs": 813,
+  "generated_at": "2026-12-04T16:53:56.249287+00:00",
+  "total_jobs": 808,
   "total_companies": 90,
   "companies_with_jobs": 52,
   "failed_companies": [
@@ -567,6 +567,14 @@
       "company_website": "https://www.commenda.io"
     },
     {
+      "title": "Business Development Representative",
+      "department": "General",
+      "location": "Seattle, London",
+      "url": "https://www.commenda.io/careers/business-development-representative",
+      "company": "Commenda",
+      "company_website": "https://www.commenda.io"
+    },
+    {
       "title": "Account Manager",
       "department": "General",
       "location": "Seattle, San Francisco, London, Bengaluru",
@@ -587,14 +595,6 @@
       "department": "General",
       "location": "San Francisco, Seattle, London",
       "url": "https://www.commenda.io/careers/video-creator",
-      "company": "Commenda",
-      "company_website": "https://www.commenda.io"
-    },
-    {
-      "title": "Generalist Nimbu",
-      "department": "General",
-      "location": "Bengaluru",
-      "url": "https://www.commenda.io/careers/generalist-nimbu",
       "company": "Commenda",
       "company_website": "https://www.commenda.io"
     },
@@ -935,14 +935,6 @@
       "company_website": "https://www.curri.com"
     },
     {
-      "title": "Senior Account Manager - Midwest & Mid-Atlantic",
-      "department": "Growth",
-      "location": "Chicago, IL",
-      "url": "https://jobs.ashbyhq.com/curri/09ff9ec5-98d3-4765-873d-64bb04054671",
-      "company": "Curri",
-      "company_website": "https://www.curri.com"
-    },
-    {
       "title": "Area Sales Manager, Outside Sales \u2013 Central US",
       "department": "Growth",
       "location": "Austin, TX",
@@ -979,6 +971,14 @@
       "department": "Growth",
       "location": "New York, NY",
       "url": "https://jobs.ashbyhq.com/curri/76a3ba03-4477-4149-8eaa-015f9d144431",
+      "company": "Curri",
+      "company_website": "https://www.curri.com"
+    },
+    {
+      "title": "Senior Account Manager - Midwest & Mid-Atlantic",
+      "department": "Growth",
+      "location": "Chicago, IL",
+      "url": "https://jobs.ashbyhq.com/curri/0fce5ed5-6dcc-4e97-bfde-cf69a0743f19",
       "company": "Curri",
       "company_website": "https://www.curri.com"
     },
@@ -1311,6 +1311,14 @@
       "company_website": "https://www.faire.com"
     },
     {
+      "title": "Design Engineer, Design Platform",
+      "department": "Design",
+      "location": "New York City, NY; San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8970110002?gh_jid=8970110002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
       "title": "Director, Global Equity",
       "department": "Accounting",
       "location": "Remote - US",
@@ -1439,22 +1447,6 @@
       "company_website": "https://www.faire.com"
     },
     {
-      "title": "Senior Applied AI/ML Scientist - Compass",
-      "department": "Algorithms & Data",
-      "location": "Kitchener-Waterloo, ON; Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8610312002?gh_jid=8610312002",
-      "company": "Faire",
-      "company_website": "https://www.faire.com"
-    },
-    {
-      "title": "Senior Applied AI/ML Scientist - Compass",
-      "department": "Algorithms & Data",
-      "location": "New York City, NY; San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8610263002?gh_jid=8610263002",
-      "company": "Faire",
-      "company_website": "https://www.faire.com"
-    },
-    {
       "title": "Senior Applied AI/ML Scientist - Listing Quality",
       "department": "Algorithms & Data",
       "location": "San Francisco, CA",
@@ -1537,16 +1529,16 @@
     {
       "title": "Senior Director, Head of Paid Marketing",
       "department": "Marketing",
-      "location": "San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8872721002?gh_jid=8872721002",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/faire/jobs/8881701002?gh_jid=8881701002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
       "title": "Senior Director, Head of Paid Marketing",
       "department": "Marketing",
-      "location": "New York City, NY",
-      "url": "https://boards.greenhouse.io/faire/jobs/8881701002?gh_jid=8881701002",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8872721002?gh_jid=8872721002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1673,16 +1665,24 @@
     {
       "title": "Staff Data Infrastructure Engineer",
       "department": "Engineering",
-      "location": "Kitchener-Waterloo, ON; Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8860409002?gh_jid=8860409002",
+      "location": "New York City, NY; San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8806617002?gh_jid=8806617002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
       "title": "Staff Data Infrastructure Engineer",
       "department": "Engineering",
+      "location": "Kitchener-Waterloo, ON; Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8860409002?gh_jid=8860409002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Staff Designer, Design Platform",
+      "department": "Design",
       "location": "New York City, NY; San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8806617002?gh_jid=8806617002",
+      "url": "https://boards.greenhouse.io/faire/jobs/8970093002?gh_jid=8970093002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1697,16 +1697,16 @@
     {
       "title": "Staff Engineer - Experimentation Platform",
       "department": "Engineering",
-      "location": "San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8691384002?gh_jid=8691384002",
+      "location": "Kitchener-Waterloo, ON; Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8691459002?gh_jid=8691459002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
       "title": "Staff Engineer - Experimentation Platform",
       "department": "Engineering",
-      "location": "Kitchener-Waterloo, ON; Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8691459002?gh_jid=8691459002",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8691384002?gh_jid=8691384002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1761,16 +1761,16 @@
     {
       "title": "Staff Software Engineer - Product Security",
       "department": "Security",
-      "location": "San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
+      "location": "Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
       "title": "Staff Software Engineer - Product Security",
       "department": "Security",
-      "location": "Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1887,6 +1887,14 @@
       "company_website": "https://future.co"
     },
     {
+      "title": "Lead Security Engineer",
+      "department": "Engineering",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/future/jobs/4760737005",
+      "company": "Future",
+      "company_website": "https://future.co"
+    },
+    {
       "title": "Registered Dietitian",
       "department": "Performance Team",
       "location": "Remote",
@@ -1979,6 +1987,14 @@
       "department": "Product Design",
       "location": "NYC",
       "url": "https://jobs.ashbyhq.com/geniusai/e6bb10bc-6c62-4688-a1b0-b8643cf26052",
+      "company": "Genius AI",
+      "company_website": "https://www.glossgenius.com"
+    },
+    {
+      "title": "Customer Support Expert - New Grad",
+      "department": "Customer Experience",
+      "location": "USA",
+      "url": "https://jobs.ashbyhq.com/geniusai/2e753e6b-7250-4a5a-ba5f-2c2a5f95c5ee",
       "company": "Genius AI",
       "company_website": "https://www.glossgenius.com"
     },
@@ -2207,14 +2223,6 @@
       "company_website": "https://joinhandshake.com"
     },
     {
-      "title": "Lead Recruiter",
-      "department": "General",
-      "location": "Lead Recruiter, General & Administrative, India",
-      "url": "https://jobs.ashbyhq.com/handshake/d01f67e7-5658-4b75-a296-9765c708fbab",
-      "company": "Handshake",
-      "company_website": "https://joinhandshake.com"
-    },
-    {
       "title": "Machine Learning Engineer",
       "department": "General",
       "location": "Machine Learning Engineer, Engineering, San Francisco, CA",
@@ -2235,6 +2243,14 @@
       "department": "General",
       "location": "Manager, Scaled Customer Success, Employer Revenue, New York, NY; San Francisco, CA",
       "url": "https://jobs.ashbyhq.com/handshake/66024b3f-179a-4c5d-8bac-a723859eddff",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
+      "title": "Manager, Strategic Projects",
+      "department": "General",
+      "location": "Manager, Strategic Projects, HAI Delivery Ops, India",
+      "url": "https://jobs.ashbyhq.com/handshake/23c2f266-cce4-44f0-ad2f-9a62cc9801d3",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
@@ -2527,6 +2543,14 @@
       "company_website": "https://joinhandshake.com"
     },
     {
+      "title": "Strategic Projects Lead",
+      "department": "General",
+      "location": "Strategic Projects Lead, HAI Delivery Ops, India",
+      "url": "https://jobs.ashbyhq.com/handshake/11193c7b-e34d-4a29-a14a-f1d4be438cf8",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
       "title": "Strategic Projects Lead, Coding",
       "department": "General",
       "location": "Strategic Projects Lead, Coding, HAI Delivery Ops, San Francisco, CA; New York, NY",
@@ -2546,7 +2570,7 @@
       "title": "Strategic Projects Lead, Professional",
       "department": "General",
       "location": "Strategic Projects Lead, Professional, HAI Delivery Ops, San Francisco, CA; New York, NY",
-      "url": "https://jobs.ashbyhq.com/handshake/500b6646-6579-44bb-b059-dcbe0fb50193",
+      "url": "https://jobs.ashbyhq.com/handshake/f71d779c-a09b-402b-b928-0c46f8b15654",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
@@ -2571,6 +2595,14 @@
       "department": "General",
       "location": "Strategic Projects Lead, STEM, HAI Delivery Ops, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/09d15a6d-4eea-414b-91ca-3e2628a0b43d",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
+      "title": "Support Specialist, Contract",
+      "department": "General",
+      "location": "Support Specialist, Contract, Global Support, Remote (USA)",
+      "url": "https://jobs.ashbyhq.com/handshake/e9507060-81b9-44e2-b98e-c6dcf4c4c77b",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
@@ -2643,14 +2675,6 @@
       "department": "Backend Engineering",
       "location": "Distributed, \ud83c\uddfa\ud83c\uddf8 + \ud83c\udde8\ud83c\udde6 (US + Canada)",
       "url": "https://job-boards.greenhouse.io/hatchcareers/jobs/4683890006",
-      "company": "Hatch Baby",
-      "company_website": "https://www.hatch.co"
-    },
-    {
-      "title": "Staff Mobile Engineer",
-      "department": "Mobile Engineering",
-      "location": "Distributed, \ud83c\uddfa\ud83c\uddf8 + \ud83c\udde8\ud83c\udde6 (US + Canada)",
-      "url": "https://job-boards.greenhouse.io/hatchcareers/jobs/4724908006",
       "company": "Hatch Baby",
       "company_website": "https://www.hatch.co"
     },
@@ -3415,14 +3439,6 @@
       "company_website": "https://www.justworks.com"
     },
     {
-      "title": "Group Product Manager, Advisor Channel",
-      "department": "Product",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/7904159?gh_jid=7904159",
-      "company": "JustWorks",
-      "company_website": "https://www.justworks.com"
-    },
-    {
       "title": "Head of Customer Lifecycle Marketing",
       "department": "Marketing",
       "location": "New York, New York",
@@ -3489,16 +3505,16 @@
     {
       "title": "Manager, International Onboarding (EOR)",
       "department": "Customer Success, International Products",
-      "location": "Mexico City, Mexico",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
     {
       "title": "Manager, International Onboarding (EOR)",
       "department": "Customer Success, International Products",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
+      "location": "Mexico City, Mexico",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3705,16 +3721,16 @@
     {
       "title": "Senior Manager, Regulatory Compliance and Licensing",
       "department": "Legal & Compliance",
-      "location": "Tampa, Florida",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8325517?gh_jid=8325517",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8257440?gh_jid=8257440",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
     {
       "title": "Senior Manager, Regulatory Compliance and Licensing",
       "department": "Legal & Compliance",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8257440?gh_jid=8257440",
+      "location": "Tampa, Florida",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8325517?gh_jid=8325517",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3951,6 +3967,22 @@
       "company_website": "https://www.kingenergy.com"
     },
     {
+      "title": "Account Executive",
+      "department": "Account Executive",
+      "location": "London, UK",
+      "url": "https://lattice.com/job?gh_jid=8576037002",
+      "company": "Lattice",
+      "company_website": "https://lattice.com"
+    },
+    {
+      "title": "Account Executive, Upmarket",
+      "department": "Account Executive",
+      "location": "US Remote",
+      "url": "https://lattice.com/job?gh_jid=8969373002",
+      "company": "Lattice",
+      "company_website": "https://lattice.com"
+    },
+    {
       "title": "Engineering Manager, Integrations",
       "department": "Engineering",
       "location": "Remote - US",
@@ -3963,6 +3995,14 @@
       "department": "Engineering",
       "location": "Remote - Canada",
       "url": "https://lattice.com/job?gh_jid=8906494002",
+      "company": "Lattice",
+      "company_website": "https://lattice.com"
+    },
+    {
+      "title": "Tax Manager",
+      "department": "Finance",
+      "location": "Remote",
+      "url": "https://lattice.com/job?gh_jid=8967392002",
       "company": "Lattice",
       "company_website": "https://lattice.com"
     },
@@ -4375,14 +4415,6 @@
       "company_website": "https://www.owner.com"
     },
     {
-      "title": "Staff Software Engineer, Guest Acquisition",
-      "department": "Engineering, Product, and Design",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/owner/24d84705-5c07-4ceb-8cbd-cc1cb24db851",
-      "company": "Owner",
-      "company_website": "https://www.owner.com"
-    },
-    {
       "title": "Talent Sourcer, Engineering",
       "department": "G&A",
       "location": "Remote - United States",
@@ -4455,14 +4487,6 @@
       "company_website": "https://www.owner.com"
     },
     {
-      "title": "Customer Success Manager, Strategic (US/Canada)",
-      "department": "Customer Experience",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/owner/6eaa2c02-9647-41b4-a730-ae308e089fd4",
-      "company": "Owner",
-      "company_website": "https://www.owner.com"
-    },
-    {
       "title": "Senior Financial Planning & Strategy Analyst",
       "department": "G&A",
       "location": "San Francisco",
@@ -4487,9 +4511,9 @@
       "company_website": "https://www.owner.com"
     },
     {
-      "title": "Sales Enablement Manager, Account Executives",
+      "title": "Revenue Enablement Manager, Account Executives",
       "department": "Revenue",
-      "location": "No Location",
+      "location": "Remote - United States",
       "url": "https://jobs.ashbyhq.com/owner/675d6f1e-5c25-4a9a-a3cb-d588d511b4d3",
       "company": "Owner",
       "company_website": "https://www.owner.com"
@@ -4895,14 +4919,6 @@
       "company_website": "https://www.resortpass.com"
     },
     {
-      "title": "Senior Finance Manager",
-      "department": "Finance",
-      "location": "Toronto, Ontario",
-      "url": "https://jobs.ashbyhq.com/resq/5a9ed4f1-fa1b-40d3-bf5f-ff6612fe64cb",
-      "company": "ResQ",
-      "company_website": "https://www.getresq.com"
-    },
-    {
       "title": "Account Manager",
       "department": "Customer Operations",
       "location": "Toronto, Ontario",
@@ -4959,42 +4975,10 @@
       "company_website": "https://shopmy.us"
     },
     {
-      "title": "Account Director - EnterpriseNew York, NY",
+      "title": "Introduce Yourself",
       "department": "General",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/shopmy/jobs/4943876008",
-      "company": "Shop My",
-      "company_website": "https://shopmy.us"
-    },
-    {
-      "title": "Account Executive, SMBNew York, NY",
-      "department": "General",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/shopmy/jobs/5432740008",
-      "company": "Shop My",
-      "company_website": "https://shopmy.us"
-    },
-    {
-      "title": "Agent ManagerUSA-Remote",
-      "department": "General",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/shopmy/jobs/5309553008",
-      "company": "Shop My",
-      "company_website": "https://shopmy.us"
-    },
-    {
-      "title": "Associate, Client StrategyNew York, NY",
-      "department": "General",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/shopmy/jobs/4085872008",
-      "company": "Shop My",
-      "company_website": "https://shopmy.us"
-    },
-    {
-      "title": "Billing AssociateNew York, NY",
-      "department": "General",
-      "location": "New York",
-      "url": "https://job-boards.greenhouse.io/shopmy/jobs/5480660008",
+      "location": "Not specified",
+      "url": "mailto:careers@shopmy.us",
       "company": "Shop My",
       "company_website": "https://shopmy.us"
     },
@@ -5035,6 +5019,14 @@
       "department": "Engineering",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6185008004",
+      "company": "Sourcegraph",
+      "company_website": "https://www.sourcegraph.com"
+    },
+    {
+      "title": "People Operations Specialist (IC2\u2013IC3)",
+      "department": "People",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6279526004",
       "company": "Sourcegraph",
       "company_website": "https://www.sourcegraph.com"
     },
@@ -5159,7 +5151,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementFremont, CA$103k\u2013$126k/yrFull-time10 days ago",
+      "title": "General ManagerStore ManagementFremont, CA$103k\u2013$126k/yrFull-time11 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-28",
@@ -5279,7 +5271,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "Assistant General ManagerStore ManagementVacaville, CA$75k\u2013$92k/yrFull-time19 days ago",
+      "title": "Assistant General ManagerStore ManagementVacaville, CA$75k\u2013$92k/yrFull-time21 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/assistant-general-manager-vacaville-ca",
@@ -5287,7 +5279,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementVacaville, CA$87k\u2013$106k/yrFull-time19 days ago",
+      "title": "General ManagerStore ManagementVacaville, CA$87k\u2013$106k/yrFull-time21 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-vacaville-ca",
@@ -5415,14 +5407,6 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Manager, Commercial Sales",
-      "department": "Managed",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/462ab7f9-e5d6-4569-b7ec-68385a32012e",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
       "title": "Senior Design Technologist, AI Tooling",
       "department": "Engineering, Product, Design, and Marketing",
       "location": "Hub - San Francisco",
@@ -5443,22 +5427,6 @@
       "department": "Managed",
       "location": "Remote - United States",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/dfcb700e-c762-40ee-b72d-e283d1b792e0",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
-      "title": "Senior AI Product Counsel",
-      "department": "G&A",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/f43f7fb2-6a8e-424b-880b-8030f3113a31",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
-      "title": "Senior Enterprise Sales Manager",
-      "department": "Managed",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/347b4731-38ca-46bd-bc39-bb115cb4c9c1",
       "company": "Superhuman",
       "company_website": "https://superhuman.com"
     },
@@ -5511,26 +5479,10 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Commercial Sales Manager, Superhuman for Education",
-      "department": "Managed",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/97e18739-27bb-413d-9cfb-ae4603f7f079",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
       "title": "Senior Technical Program Manager, Platform (Central Infrastructure)",
       "department": "G&A",
       "location": "Hub - New York",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/ad6a1363-727e-4228-a94b-74369b123742",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
-      "title": "Corporate Security Engineer",
-      "department": "Engineering, Product, Design, and Marketing",
-      "location": "Hub - Berlin",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/bc3c8fd3-470d-4a97-8602-dcafd1e72219",
       "company": "Superhuman",
       "company_website": "https://superhuman.com"
     },
@@ -5791,14 +5743,6 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Business Development Representative, Superhuman for Education",
-      "department": "Managed",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/40dc3d1c-3893-4593-9465-cf37204f77f1",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
       "title": "Senior Product Manager, Go",
       "department": "Engineering, Product, Design, and Marketing",
       "location": "Hub - San Francisco",
@@ -5895,7 +5839,7 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Organic Growth Lead, SAGE",
+      "title": "Organic Social Lead, SAGE",
       "department": "Engineering, Product, Design, and Marketing",
       "location": "Hub - New York",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4166f067-3c5d-4401-beda-17e10dd1d433",
@@ -5923,6 +5867,14 @@
       "department": "Engineering, Product, Design, and Marketing",
       "location": "Hub - Berlin",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/9185b03c-02b9-48d4-8e2f-163202c0e690",
+      "company": "Superhuman",
+      "company_website": "https://superhuman.com"
+    },
+    {
+      "title": "Senior AI Product Counsel",
+      "department": "G&A",
+      "location": "Hub - San Francisco",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/a69e0f44-6361-4eb6-ab6c-a6ae836e86f9",
       "company": "Superhuman",
       "company_website": "https://superhuman.com"
     },
@@ -6225,8 +6177,16 @@
     {
       "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
       "department": "Wonderschool Substitutes (SubPool)",
-      "location": "West Bend, Wisconsin, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8161593003",
+      "location": "Appleton, Wisconsin, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223769003",
+      "company": "Wonderschool",
+      "company_website": "https://www.wonderschool.com"
+    },
+    {
+      "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
+      "department": "Wonderschool Substitutes (SubPool)",
+      "location": "Cedarburg, Wisconsin, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223398003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
@@ -6234,15 +6194,7 @@
       "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
       "department": "Wonderschool Substitutes (SubPool)",
       "location": "Fond du Lac, Wisconsin, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8161471003",
-      "company": "Wonderschool",
-      "company_website": "https://www.wonderschool.com"
-    },
-    {
-      "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
-      "department": "Wonderschool Substitutes (SubPool)",
-      "location": "Appleton, Wisconsin, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8161587003",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223768003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
@@ -6250,31 +6202,7 @@
       "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
       "department": "Wonderschool Substitutes (SubPool)",
       "location": "Mequon, Wisconsin, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8161589003",
-      "company": "Wonderschool",
-      "company_website": "https://www.wonderschool.com"
-    },
-    {
-      "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
-      "department": "Wonderschool Substitutes (SubPool)",
-      "location": "Sheboygan, Wisconsin, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8161591003",
-      "company": "Wonderschool",
-      "company_website": "https://www.wonderschool.com"
-    },
-    {
-      "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
-      "department": "Wonderschool Substitutes (SubPool)",
-      "location": "Port Washington, Wisconsin, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8161595003",
-      "company": "Wonderschool",
-      "company_website": "https://www.wonderschool.com"
-    },
-    {
-      "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
-      "department": "Wonderschool Substitutes (SubPool)",
-      "location": "Oshkosh, Wisconsin, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8161601003",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223772003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
@@ -6282,7 +6210,39 @@
       "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
       "department": "Wonderschool Substitutes (SubPool)",
       "location": "Clintonville, Wisconsin, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8179114003",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223775003",
+      "company": "Wonderschool",
+      "company_website": "https://www.wonderschool.com"
+    },
+    {
+      "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
+      "department": "Wonderschool Substitutes (SubPool)",
+      "location": "Sheboygan, Wisconsin, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223776003",
+      "company": "Wonderschool",
+      "company_website": "https://www.wonderschool.com"
+    },
+    {
+      "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
+      "department": "Wonderschool Substitutes (SubPool)",
+      "location": "West Bend, Wisconsin, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223777003",
+      "company": "Wonderschool",
+      "company_website": "https://www.wonderschool.com"
+    },
+    {
+      "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
+      "department": "Wonderschool Substitutes (SubPool)",
+      "location": "Port Washington, Wisconsin, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223783003",
+      "company": "Wonderschool",
+      "company_website": "https://www.wonderschool.com"
+    },
+    {
+      "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $16-$17/hr",
+      "department": "Wonderschool Substitutes (SubPool)",
+      "location": "Oshkosh, Wisconsin, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223787003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
@@ -6290,7 +6250,7 @@
       "title": "Part-Time Substitute Teacher (Preschool/Daycare) - $17-$20/hr",
       "department": "Wonderschool Substitutes (SubPool)",
       "location": "Green Bay, Wisconsin, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8161385003",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223765003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
@@ -6305,16 +6265,8 @@
     {
       "title": "Part-Time Substitute Teacher (Up to $144 Daily)",
       "department": "Wonderschool Substitutes (SubPool)",
-      "location": "Leland, North Carolina, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8034552003",
-      "company": "Wonderschool",
-      "company_website": "https://www.wonderschool.com"
-    },
-    {
-      "title": "Part-Time Substitute Teacher (Up to $144 Daily)",
-      "department": "Wonderschool Substitutes (SubPool)",
       "location": "Shallotte, North Carolina, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8034547003",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223838003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
@@ -6322,7 +6274,7 @@
       "title": "Part-Time Substitute Teacher (Up to $144 Daily)",
       "department": "Wonderschool Substitutes (SubPool)",
       "location": "Southport, North Carolina, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8034550003",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223840003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
@@ -6330,7 +6282,15 @@
       "title": "Part-Time Substitute Teacher (Up to $144 Daily)",
       "department": "Wonderschool Substitutes (SubPool)",
       "location": "Wilmington, North Carolina, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8034545003",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223834003",
+      "company": "Wonderschool",
+      "company_website": "https://www.wonderschool.com"
+    },
+    {
+      "title": "Part-Time Substitute Teacher (Up to $144 Daily)",
+      "department": "Wonderschool Substitutes (SubPool)",
+      "location": "Leland, North Carolina, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8223839003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
