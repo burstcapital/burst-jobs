@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T17:04:27.363032+00:00",
-  "total_jobs": 820,
+  "generated_at": "2026-12-07T21:43:44.507369+00:00",
+  "total_jobs": 814,
   "total_companies": 90,
   "companies_with_jobs": 52,
   "failed_companies": [
@@ -62,6 +62,10 @@
     },
     {
       "name": "Prox",
+      "reason": "no jobs page found"
+    },
+    {
+      "name": "Sibli",
       "reason": "no jobs page found"
     },
     {
@@ -283,14 +287,6 @@
       "company_website": "https://www.cambly.com"
     },
     {
-      "title": "Business Development Representative",
-      "department": "Marketing",
-      "location": "US - Remote",
-      "url": "https://job-boards.greenhouse.io/canopyworks/jobs/4185702009",
-      "company": "Canopy",
-      "company_website": "https://www.canopyworks.com"
-    },
-    {
       "title": "Controller",
       "department": "Finance",
       "location": "SF Bay Area or Remote",
@@ -327,14 +323,6 @@
       "department": "CX",
       "location": "West Coast - US",
       "url": "https://job-boards.greenhouse.io/canopyworks/jobs/4225201009",
-      "company": "Canopy",
-      "company_website": "https://www.canopyworks.com"
-    },
-    {
-      "title": "Senior Product Manager - Platform",
-      "department": "Product",
-      "location": "SF Bay Area or Greater NYC Area or Remote",
-      "url": "https://job-boards.greenhouse.io/canopyworks/jobs/4304385009",
       "company": "Canopy",
       "company_website": "https://www.canopyworks.com"
     },
@@ -539,10 +527,10 @@
       "company_website": "https://www.commenda.io"
     },
     {
-      "title": "Software Engineer \u2013 Product",
+      "title": "Software Engineer \u2013 Platform",
       "department": "General",
-      "location": "Bengaluru",
-      "url": "https://www.commenda.io/careers/software-engineer-product",
+      "location": "San Francisco, Bengaluru",
+      "url": "https://www.commenda.io/careers/software-engineer-platform",
       "company": "Commenda",
       "company_website": "https://www.commenda.io"
     },
@@ -631,14 +619,6 @@
       "department": "Engineering",
       "location": "United States",
       "url": "https://job-boards.greenhouse.io/courtyardinc/jobs/4230146009",
-      "company": "Courtyard",
-      "company_website": "https://courtyard.io"
-    },
-    {
-      "title": "Head of Creative - Design",
-      "department": "Marketing",
-      "location": "United States",
-      "url": "https://job-boards.greenhouse.io/courtyardinc/jobs/4415386009",
       "company": "Courtyard",
       "company_website": "https://courtyard.io"
     },
@@ -903,14 +883,6 @@
       "department": "Growth",
       "location": "Bakersfield, CA",
       "url": "https://jobs.ashbyhq.com/curri/d3214db4-ea22-4d28-a715-67fd85f5c951",
-      "company": "Curri",
-      "company_website": "https://www.curri.com"
-    },
-    {
-      "title": "Customer Service Operations Representative (Remote, US)",
-      "department": "Operations",
-      "location": "Miami, FL",
-      "url": "https://jobs.ashbyhq.com/curri/3cae4fcb-0792-4caa-a966-be4de7e942c7",
       "company": "Curri",
       "company_website": "https://www.curri.com"
     },
@@ -1283,18 +1255,10 @@
       "company_website": "https://www.faire.com"
     },
     {
-      "title": "Applied AI/ML Scientist, Intern - Winter 2027",
-      "department": "Algorithms & Data",
-      "location": "San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8870975002?gh_jid=8870975002",
-      "company": "Faire",
-      "company_website": "https://www.faire.com"
-    },
-    {
       "title": "Brand Operations, Process Area Supervisor",
       "department": "Fulfillment",
       "location": "Chicago, IL",
-      "url": "https://boards.greenhouse.io/faire/jobs/8820890002?gh_jid=8820890002",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974618002?gh_jid=8974618002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1501,16 +1465,16 @@
     {
       "title": "Senior Applied ML/AI Scientist - Search",
       "department": "Algorithms & Data",
-      "location": "Kitchener-Waterloo, ON; Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8618151002?gh_jid=8618151002",
+      "location": "New York City, NY; San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8660923002?gh_jid=8660923002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
       "title": "Senior Applied ML/AI Scientist - Search",
       "department": "Algorithms & Data",
-      "location": "New York City, NY; San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8660923002?gh_jid=8660923002",
+      "location": "Kitchener-Waterloo, ON; Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8618151002?gh_jid=8618151002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1533,16 +1497,16 @@
     {
       "title": "Senior Director, Head of Paid Marketing",
       "department": "Marketing",
-      "location": "New York City, NY",
-      "url": "https://boards.greenhouse.io/faire/jobs/8881701002?gh_jid=8881701002",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8872721002?gh_jid=8872721002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
       "title": "Senior Director, Head of Paid Marketing",
       "department": "Marketing",
-      "location": "San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8872721002?gh_jid=8872721002",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/faire/jobs/8881701002?gh_jid=8881701002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1611,6 +1575,22 @@
       "company_website": "https://www.faire.com"
     },
     {
+      "title": "Senior Security Engineer - Infrastructure Security",
+      "department": "Security",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974238002?gh_jid=8974238002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Senior Security Engineer - Infrastructure Security",
+      "department": "Security",
+      "location": "Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974236002?gh_jid=8974236002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
       "title": "Senior Software Engineer - Product Security",
       "department": "Security",
       "location": "Toronto, ON",
@@ -1667,22 +1647,6 @@
       "company_website": "https://www.faire.com"
     },
     {
-      "title": "Staff Data Infrastructure Engineer",
-      "department": "Engineering",
-      "location": "Kitchener-Waterloo, ON; Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8860409002?gh_jid=8860409002",
-      "company": "Faire",
-      "company_website": "https://www.faire.com"
-    },
-    {
-      "title": "Staff Data Infrastructure Engineer",
-      "department": "Engineering",
-      "location": "New York City, NY; San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8806617002?gh_jid=8806617002",
-      "company": "Faire",
-      "company_website": "https://www.faire.com"
-    },
-    {
       "title": "Staff Designer, Design Platform",
       "department": "Design",
       "location": "New York City, NY; San Francisco, CA",
@@ -1701,16 +1665,16 @@
     {
       "title": "Staff Engineer - Experimentation Platform",
       "department": "Engineering",
-      "location": "San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8691384002?gh_jid=8691384002",
+      "location": "Kitchener-Waterloo, ON; Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8691459002?gh_jid=8691459002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
       "title": "Staff Engineer - Experimentation Platform",
       "department": "Engineering",
-      "location": "Kitchener-Waterloo, ON; Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8691459002?gh_jid=8691459002",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8691384002?gh_jid=8691384002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1727,6 +1691,14 @@
       "department": "Design",
       "location": "New York City, NY; San Francisco, CA",
       "url": "https://boards.greenhouse.io/faire/jobs/8940599002?gh_jid=8940599002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Staff Product Manager, Ads Bidding",
+      "department": "Product",
+      "location": "New York City, NY; San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974053002?gh_jid=8974053002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1763,10 +1735,18 @@
       "company_website": "https://www.faire.com"
     },
     {
-      "title": "Staff Software Engineer - Product Security",
+      "title": "Staff Security Engineer - Application Security",
       "department": "Security",
       "location": "Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974215002?gh_jid=8974215002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Staff Security Engineer - Application Security",
+      "department": "Security",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974216002?gh_jid=8974216002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1775,6 +1755,30 @@
       "department": "Security",
       "location": "San Francisco, CA",
       "url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Staff Software Engineer - Product Security",
+      "department": "Security",
+      "location": "Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Staff Technical Program Manager - Security",
+      "department": "Security",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974244002?gh_jid=8974244002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Staff Technical Program Manager - Security",
+      "department": "Security",
+      "location": "Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974243002?gh_jid=8974243002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -2259,14 +2263,6 @@
       "company_website": "https://joinhandshake.com"
     },
     {
-      "title": "Manager, Scaled Customer Success",
-      "department": "General",
-      "location": "Manager, Scaled Customer Success, Employer Revenue, New York, NY; San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/handshake/66024b3f-179a-4c5d-8bac-a723859eddff",
-      "company": "Handshake",
-      "company_website": "https://joinhandshake.com"
-    },
-    {
       "title": "Manager, Strategic Projects",
       "department": "General",
       "location": "Manager, Strategic Projects, HAI Delivery Ops, India",
@@ -2371,14 +2367,6 @@
       "company_website": "https://joinhandshake.com"
     },
     {
-      "title": "Senior Applied AI Engineer",
-      "department": "General",
-      "location": "Senior Applied AI Engineer, Engineering, San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/handshake/fc042441-b093-4f16-a308-5c6e8baea669",
-      "company": "Handshake",
-      "company_website": "https://joinhandshake.com"
-    },
-    {
       "title": "Senior Data Analyst, Finance and Payments",
       "department": "General",
       "location": "Senior Data Analyst, Finance and Payments, General & Administrative, San Francisco, CA",
@@ -2443,26 +2431,10 @@
       "company_website": "https://joinhandshake.com"
     },
     {
-      "title": "Senior Software Engineer, Annotations",
-      "department": "General",
-      "location": "Senior Software Engineer, Annotations, Engineering, San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/handshake/d0920e75-c872-4f73-87a2-c54ee84725bc",
-      "company": "Handshake",
-      "company_website": "https://joinhandshake.com"
-    },
-    {
       "title": "Senior Software Engineer, Coding",
       "department": "General",
       "location": "Senior Software Engineer, Coding, Engineering, India",
       "url": "https://jobs.ashbyhq.com/handshake/84843202-b7eb-4b25-891b-43e6a8a22203",
-      "company": "Handshake",
-      "company_website": "https://joinhandshake.com"
-    },
-    {
-      "title": "Senior Software Engineer, Operator Experience",
-      "department": "General",
-      "location": "Senior Software Engineer, Operator Experience, Engineering, San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/handshake/e3f93a22-f6dc-4a3a-b055-6bfe6db351c5",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
@@ -2894,7 +2866,7 @@
       "title": "Field Operations Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4701137006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2902,7 +2874,7 @@
       "title": "Field Operations Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4701137006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -3037,14 +3009,6 @@
     {
       "title": "Product Operations Analyst",
       "department": "Product Operations",
-      "location": "San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4583589006",
-      "company": "Instawork",
-      "company_website": "https://www.instawork.com"
-    },
-    {
-      "title": "Product Operations Analyst",
-      "department": "Product Operations",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4350762006",
       "company": "Instawork",
@@ -3055,6 +3019,14 @@
       "department": "Product Operations",
       "location": "Chicago, Illinois, United States",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4583588006",
+      "company": "Instawork",
+      "company_website": "https://www.instawork.com"
+    },
+    {
+      "title": "Product Operations Analyst",
+      "department": "Product Operations",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4583589006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -3339,14 +3311,6 @@
       "company_website": "https://www.justworks.com"
     },
     {
-      "title": "Customer Support Specialist, Benefits",
-      "department": "Customer Success",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8336968?gh_jid=8336968",
-      "company": "JustWorks",
-      "company_website": "https://www.justworks.com"
-    },
-    {
       "title": "Director, Customer Onboarding",
       "department": "Customer Success",
       "location": "New York, New York",
@@ -3355,10 +3319,10 @@
       "company_website": "https://www.justworks.com"
     },
     {
-      "title": "Director, Implementation & Transformation",
-      "department": "Operations, Payments & Tax",
+      "title": "Director, Customer Success",
+      "department": "Customer Success",
       "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8089577?gh_jid=8089577",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8263097?gh_jid=8263097",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3367,6 +3331,14 @@
       "department": "Operations, Payments & Tax",
       "location": "Tampa, Florida",
       "url": "https://boards.greenhouse.io/justworks/jobs/8112896?gh_jid=8112896",
+      "company": "JustWorks",
+      "company_website": "https://www.justworks.com"
+    },
+    {
+      "title": "Director, Implementation & Transformation",
+      "department": "Operations, Payments & Tax",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8089577?gh_jid=8089577",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3517,16 +3489,16 @@
     {
       "title": "Manager, International Onboarding (EOR)",
       "department": "Customer Success, International Products",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
+      "location": "Mexico City, Mexico",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
     {
       "title": "Manager, International Onboarding (EOR)",
       "department": "Customer Success, International Products",
-      "location": "Mexico City, Mexico",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8359309?gh_jid=8359309",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8359307?gh_jid=8359307",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3635,6 +3607,14 @@
       "company_website": "https://www.justworks.com"
     },
     {
+      "title": "Senior Customer Support Systems Administrator",
+      "department": "Operations, Benefits",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8448110?gh_jid=8448110",
+      "company": "JustWorks",
+      "company_website": "https://www.justworks.com"
+    },
+    {
       "title": "Senior Database Reliability Engineer",
       "department": "Engineering",
       "location": "New York, New York",
@@ -3733,16 +3713,16 @@
     {
       "title": "Senior Manager, Regulatory Compliance and Licensing",
       "department": "Legal & Compliance",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8257440?gh_jid=8257440",
+      "location": "Tampa, Florida",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8325517?gh_jid=8325517",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
     {
       "title": "Senior Manager, Regulatory Compliance and Licensing",
       "department": "Legal & Compliance",
-      "location": "Tampa, Florida",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8325517?gh_jid=8325517",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8257440?gh_jid=8257440",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3987,8 +3967,16 @@
       "company_website": "https://www.kingenergy.com"
     },
     {
-      "title": "Account Executive",
+      "title": "Account Executive - Mid Market",
       "department": "Account Executive",
+      "location": "Remote",
+      "url": "https://lattice.com/job?gh_jid=8969771002",
+      "company": "Lattice",
+      "company_website": "https://lattice.com"
+    },
+    {
+      "title": "Account Executive, Mid-Market",
+      "department": "Account Executive - International",
       "location": "London, UK",
       "url": "https://lattice.com/job?gh_jid=8576037002",
       "company": "Lattice",
@@ -4003,26 +3991,10 @@
       "company_website": "https://lattice.com"
     },
     {
-      "title": "Engineering Manager, Integrations",
-      "department": "Engineering",
-      "location": "Remote - US",
-      "url": "https://lattice.com/job?gh_jid=8906493002",
-      "company": "Lattice",
-      "company_website": "https://lattice.com"
-    },
-    {
-      "title": "Engineering Manager, Integrations",
-      "department": "Engineering",
-      "location": "Remote - Canada",
-      "url": "https://lattice.com/job?gh_jid=8906494002",
-      "company": "Lattice",
-      "company_website": "https://lattice.com"
-    },
-    {
-      "title": "Senior GRC & Customer Trust Engineer",
-      "department": "Engineering",
-      "location": "Remote - Canada",
-      "url": "https://lattice.com/job?gh_jid=8921160002",
+      "title": "Senior Recruiter, Go-To-Market",
+      "department": "People",
+      "location": "Remote",
+      "url": "https://lattice.com/job?gh_jid=8973064002",
       "company": "Lattice",
       "company_website": "https://lattice.com"
     },
@@ -4059,42 +4031,10 @@
       "company_website": "https://medely.com"
     },
     {
-      "title": "Founding Account Executive",
-      "department": "GTM",
-      "location": "New York",
-      "url": "https://jobs.ashbyhq.com/Mintive/bea113f3-3873-488c-b450-8e4e8339962b",
-      "company": "MintMCP",
-      "company_website": "https://www.mintmcp.com"
-    },
-    {
       "title": "Software Engineer",
       "department": "Engineering",
       "location": "San Mateo, CA",
-      "url": "https://jobs.ashbyhq.com/Mintive/a5305404-c72f-4fd5-98c4-a38f264b0a19",
-      "company": "MintMCP",
-      "company_website": "https://www.mintmcp.com"
-    },
-    {
-      "title": "Founding Sales Engineer",
-      "department": "GTM",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/Mintive/f8fc7097-725b-400f-834d-ace9b652b1a7",
-      "company": "MintMCP",
-      "company_website": "https://www.mintmcp.com"
-    },
-    {
-      "title": "Technical Customer Success Manager",
-      "department": "GTM",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/Mintive/84cc4d17-5074-476b-a640-b4cf1f7f756e",
-      "company": "MintMCP",
-      "company_website": "https://www.mintmcp.com"
-    },
-    {
-      "title": "Founding Product Marketing Manager",
-      "department": "GTM",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/Mintive/78c3ac12-c190-462b-af87-554e7c90132e",
+      "url": "https://jobs.ashbyhq.com/Mintive/e76af34c-ac49-44df-b073-5b6e7f71fe47",
       "company": "MintMCP",
       "company_website": "https://www.mintmcp.com"
     },
@@ -4102,7 +4042,39 @@
       "title": "Founding Growth Marketer",
       "department": "GTM",
       "location": "San Francisco, CA",
-      "url": "https://jobs.ashbyhq.com/Mintive/b8f655c8-4c52-475e-b890-e548db9dddb7",
+      "url": "https://jobs.ashbyhq.com/Mintive/7b884091-b5d3-44a5-b25b-75f9e87c9748",
+      "company": "MintMCP",
+      "company_website": "https://www.mintmcp.com"
+    },
+    {
+      "title": "Founding Sales Engineer",
+      "department": "GTM",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/Mintive/01fa3079-d7d2-45f6-bfd6-fa5f831f2f6d",
+      "company": "MintMCP",
+      "company_website": "https://www.mintmcp.com"
+    },
+    {
+      "title": "Founding Account Executive",
+      "department": "GTM",
+      "location": "New York",
+      "url": "https://jobs.ashbyhq.com/Mintive/66446e09-c874-4816-94c1-0537b82d33be",
+      "company": "MintMCP",
+      "company_website": "https://www.mintmcp.com"
+    },
+    {
+      "title": "Founding Product Marketing Manager",
+      "department": "GTM",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/Mintive/14fdeec7-7b1f-45d9-8660-3bfbb46fe11d",
+      "company": "MintMCP",
+      "company_website": "https://www.mintmcp.com"
+    },
+    {
+      "title": "Technical Customer Success Manager",
+      "department": "GTM",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/Mintive/fc190db1-9a73-4d4f-9dee-35f50bd49620",
       "company": "MintMCP",
       "company_website": "https://www.mintmcp.com"
     },
@@ -5091,6 +5063,14 @@
       "company_website": "https://www.sourcegraph.com"
     },
     {
+      "title": "Product Manager [IC5]",
+      "department": "Product",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6278329004",
+      "company": "Sourcegraph",
+      "company_website": "https://www.sourcegraph.com"
+    },
+    {
       "title": "Sales Development Representative - Austin, TX [IC1]",
       "department": "Revenue",
       "location": "Austin, TX",
@@ -5099,10 +5079,10 @@
       "company_website": "https://www.sourcegraph.com"
     },
     {
-      "title": "Software Engineer - Platform [IC3]",
+      "title": "Site Reliability Engineer [IC3]",
       "department": "Engineering",
       "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6103628004",
+      "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6280042004",
       "company": "Sourcegraph",
       "company_website": "https://www.sourcegraph.com"
     },
@@ -5171,6 +5151,14 @@
       "company_website": "https://www.usestable.com"
     },
     {
+      "title": "General ManagerStore ManagementBellflower, CA$102k\u2013$125k/yrFull-timeabout 3 hours ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-31",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
       "title": "Assistant General ManagerStore ManagementBurlingame, CA$93k\u2013$105k/yrFull-timeabout 2 months ago",
       "department": "General",
       "location": "Not specified",
@@ -5195,15 +5183,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "Assistant General ManagerStore ManagementCampbell, CA$80k\u2013$97k/yrFull-time3 days ago",
-      "department": "General",
-      "location": "Not specified",
-      "url": "https://careers.stressfree.com/assistant-general-manager-30",
-      "company": "Stress-Free Auto Care",
-      "company_website": "https://www.stressfree.com"
-    },
-    {
-      "title": "Assistant General ManagerStore ManagementCupertino, CA$80k\u2013$97k/yrFull-timeabout 2 months ago",
+      "title": "Assistant General ManagerStore ManagementCupertino, CA$79k\u2013$97k/yrFull-timeabout 2 months ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/assistant-general-manager-cupertino-ca",
@@ -5219,15 +5199,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementFairfield, CA$87k\u2013$106k/yrFull-timeabout 1 month ago",
-      "department": "General",
-      "location": "Not specified",
-      "url": "https://careers.stressfree.com/general-manager-21",
-      "company": "Stress-Free Auto Care",
-      "company_website": "https://www.stressfree.com"
-    },
-    {
-      "title": "General ManagerStore ManagementFremont, CA$103k\u2013$126k/yrFull-time13 days ago",
+      "title": "General ManagerStore ManagementFremont, CA$103k\u2013$126k/yrFull-time14 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-28",
@@ -5251,7 +5223,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementKeller, TX$79k\u2013$96k/yrFull-timeabout 2 months ago",
+      "title": "General ManagerStore ManagementKeller, TX$78k\u2013$95k/yrFull-timeabout 2 months ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-10",
@@ -5275,7 +5247,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementRichardson, TX$79k\u2013$96k/yrFull-timeabout 2 months ago",
+      "title": "General ManagerStore ManagementRichardson, TX$78k\u2013$95k/yrFull-timeabout 2 months ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-15",
@@ -5323,7 +5295,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "Operations Program ManagerPeople OperationsSan Jose, CA$100k\u2013$120k/yrFull-timeabout 1 month ago",
+      "title": "Operations Program ManagerPeople OperationsSan Jose, CA$100k\u2013$120k/yrFull-timeabout 2 months ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/operations-program-manager-6",
@@ -5347,7 +5319,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "Assistant General ManagerStore ManagementVacaville, CA$75k\u2013$92k/yrFull-time23 days ago",
+      "title": "Assistant General ManagerStore ManagementVacaville, CA$75k\u2013$92k/yrFull-time24 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/assistant-general-manager-vacaville-ca",
@@ -5355,7 +5327,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementVacaville, CA$87k\u2013$106k/yrFull-time23 days ago",
+      "title": "General ManagerStore ManagementVacaville, CA$87k\u2013$106k/yrFull-time24 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-vacaville-ca",
@@ -5923,7 +5895,7 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Organic Social Lead, SAGE",
+      "title": "Organic Growth Lead (GPTZero)",
       "department": "Engineering, Product, Design, and Marketing",
       "location": "Hub - New York",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4166f067-3c5d-4401-beda-17e10dd1d433",
@@ -5947,15 +5919,7 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Software Engineer, Front-End",
-      "department": "Engineering, Product, Design, and Marketing",
-      "location": "Hub - Berlin",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/9185b03c-02b9-48d4-8e2f-163202c0e690",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
-      "title": "Senior AI Product Counsel",
+      "title": "Senior Product Counsel",
       "department": "G&A",
       "location": "Hub - San Francisco",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/a69e0f44-6361-4eb6-ab6c-a6ae836e86f9",
@@ -5963,7 +5927,7 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Software Engineer",
+      "title": "Software Engineer, Data I/O",
       "department": "Engineering, Product, Design, and Marketing",
       "location": "Hub - San Francisco",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4a712c57-0a23-4ecc-8b1e-f88e56ba361d",
@@ -6470,7 +6434,7 @@
       "title": "Business Outreach Associate",
       "department": "Special Projects",
       "location": "Manila, Philippines",
-      "url": "https://job-boards.greenhouse.io/workstream/jobs/6266001004",
+      "url": "https://job-boards.greenhouse.io/workstream/jobs/6281617004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
@@ -6486,7 +6450,7 @@
       "title": "Field Sales Partnership",
       "department": "Special Projects",
       "location": "Manila, Philippines",
-      "url": "https://job-boards.greenhouse.io/workstream/jobs/6267066004",
+      "url": "https://job-boards.greenhouse.io/workstream/jobs/6281618004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
@@ -6510,7 +6474,7 @@
       "title": "Partnership Lead",
       "department": "Special Projects",
       "location": "Manila, Philippines",
-      "url": "https://job-boards.greenhouse.io/workstream/jobs/6265975004",
+      "url": "https://job-boards.greenhouse.io/workstream/jobs/6281619004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
@@ -6519,14 +6483,6 @@
       "department": "AI- Native Services",
       "location": "Philippines",
       "url": "https://job-boards.greenhouse.io/workstream/jobs/6233039004",
-      "company": "Workstream",
-      "company_website": "https://www.workstream.us"
-    },
-    {
-      "title": "Senior Customer Implementation Specialist",
-      "department": "Customer Implementation",
-      "location": "Lehi, Utah",
-      "url": "https://job-boards.greenhouse.io/workstream/jobs/6240062004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
@@ -6565,16 +6521,16 @@
     {
       "title": "Senior Software Engineer",
       "department": "Engineering",
-      "location": "Shanghai",
-      "url": "https://job-boards.greenhouse.io/workstream/jobs/6279364004",
+      "location": "Chengdu",
+      "url": "https://job-boards.greenhouse.io/workstream/jobs/6279365004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
     {
       "title": "Senior Software Engineer",
       "department": "Engineering",
-      "location": "Chengdu",
-      "url": "https://job-boards.greenhouse.io/workstream/jobs/6279365004",
+      "location": "Shanghai",
+      "url": "https://job-boards.greenhouse.io/workstream/jobs/6279364004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
