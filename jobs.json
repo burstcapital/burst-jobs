@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:43:36.082387+00:00",
+  "generated_at": "2026-12-16T18:55:37.567121+00:00",
   "total_jobs": 809,
   "total_companies": 90,
   "companies_with_jobs": 51,
@@ -931,14 +931,6 @@
       "department": "General",
       "location": "Costa Mesa, CA",
       "url": "https://daisy-co-careers.careerplug.com/jobs/3453522",
-      "company": "Daisy",
-      "company_website": "https://daisyco.com"
-    },
-    {
-      "title": "Client support technician outbound / Smart technology",
-      "department": "General",
-      "location": "Kalamazoo, MI",
-      "url": "https://daisy-co-careers.careerplug.com/jobs/3697826",
       "company": "Daisy",
       "company_website": "https://daisyco.com"
     },
@@ -1959,6 +1951,14 @@
       "company_website": "https://www.glossgenius.com"
     },
     {
+      "title": "Technical Recruiter",
+      "department": "People",
+      "location": "NYC",
+      "url": "https://jobs.ashbyhq.com/geniusai/b715cdb2-d3b0-4793-804b-6628df7cb70f",
+      "company": "Genius AI",
+      "company_website": "https://www.glossgenius.com"
+    },
+    {
       "title": "Account Manager, EMEA",
       "department": "General",
       "location": "Account Manager, EMEA, Employer Revenue, London, UK",
@@ -1969,7 +1969,7 @@
     {
       "title": "AI Red Teamer (Remote)",
       "department": "General",
-      "location": "AI Red Teamer (Remote), HAI Delivery Ops, Remote (USA)",
+      "location": "AI Red Teamer (Remote), Handshake AI, Remote (USA)",
       "url": "https://jobs.ashbyhq.com/handshake/7788a34b-f112-467a-ba9a-b8245f8fccfb",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -1977,7 +1977,7 @@
     {
       "title": "Area Manager",
       "department": "General",
-      "location": "Area Manager, HAI Delivery Ops, Seattle, WA",
+      "location": "Area Manager, Handshake AI, Seattle, WA",
       "url": "https://jobs.ashbyhq.com/handshake/00be9848-956e-4ebf-9564-b0954ff7b2c2",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -1999,10 +1999,26 @@
       "company_website": "https://joinhandshake.com"
     },
     {
+      "title": "Data Partnerships Lead - Embedded Professionals",
+      "department": "General",
+      "location": "Data Partnerships Lead - Embedded Professionals, Employer Revenue, San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/handshake/d4eaa66a-d789-4793-bb4d-065926470da6",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
       "title": "Data Partnerships Lead - Embedded STEM",
       "department": "General",
       "location": "Data Partnerships Lead - Embedded STEM, Employer Revenue, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/cc8ba5b3-9143-4e34-a3ab-4385e9fb7ee8",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
+      "title": "Data Partnerships Lead - Professionals / STEM",
+      "department": "General",
+      "location": "Data Partnerships Lead - Professionals / STEM, Employer Revenue, San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/handshake/b92add8f-56a6-48df-beb6-6f24de949c03",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
@@ -2025,7 +2041,7 @@
     {
       "title": "Engagement Manager",
       "department": "General",
-      "location": "Engagement Manager, HAI Delivery Ops, San Francisco, CA; New York, NY",
+      "location": "Engagement Manager, Handshake AI, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/f2ed7bba-e887-474d-9bf2-894a47f0082f",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2111,6 +2127,14 @@
       "company_website": "https://joinhandshake.com"
     },
     {
+      "title": "Growth Marketing Manager",
+      "department": "General",
+      "location": "Growth Marketing Manager, Marketing, San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/handshake/f8a6aee8-09f9-4d29-ac91-517456ccd6cb",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
       "title": "GTM Engineer",
       "department": "General",
       "location": "GTM Engineer, Employer Revenue, San Francisco, CA; New York, NY",
@@ -2145,23 +2169,15 @@
     {
       "title": "Manager, Strategic Projects",
       "department": "General",
-      "location": "Manager, Strategic Projects, HAI Delivery Ops, India",
+      "location": "Manager, Strategic Projects, Handshake AI, India",
       "url": "https://jobs.ashbyhq.com/handshake/23c2f266-cce4-44f0-ad2f-9a62cc9801d3",
-      "company": "Handshake",
-      "company_website": "https://joinhandshake.com"
-    },
-    {
-      "title": "Marketing & Events Coordinator",
-      "department": "General",
-      "location": "Marketing & Events Coordinator, Marketing, London, UK",
-      "url": "https://jobs.ashbyhq.com/handshake/143b356b-b79d-4fae-a041-42b9a5ed6234",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
     {
       "title": "Member of Technical Staff, AI Engineering",
       "department": "General",
-      "location": "Member of Technical Staff, AI Engineering, HAI Research, San Francisco, CA",
+      "location": "Member of Technical Staff, AI Engineering, Handshake AI, San Francisco, CA",
       "url": "https://jobs.ashbyhq.com/handshake/08651bf1-c977-49d4-9a82-e8a770bb9970",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2169,7 +2185,7 @@
     {
       "title": "Member of Technical Staff, AI Engineering",
       "department": "General",
-      "location": "Member of Technical Staff, AI Engineering, HAI Research, India",
+      "location": "Member of Technical Staff, AI Engineering, Handshake AI, India",
       "url": "https://jobs.ashbyhq.com/handshake/4870c024-f6b8-4c2d-a5cb-e94f6c8f94a9",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2177,7 +2193,7 @@
     {
       "title": "Member of Technical Staff, Coding Agents",
       "department": "General",
-      "location": "Member of Technical Staff, Coding Agents, HAI Research, San Francisco, CA; Remote (USA); New York, NY; Mountain View, CA",
+      "location": "Member of Technical Staff, Coding Agents, Handshake AI, San Francisco, CA; Remote (USA); New York, NY; Mountain View, CA",
       "url": "https://jobs.ashbyhq.com/handshake/fb47a304-2ea1-4971-81cd-5183619f9a81",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2185,7 +2201,7 @@
     {
       "title": "Member of Technical Staff, Evals",
       "department": "General",
-      "location": "Member of Technical Staff, Evals, HAI Research, San Francisco, CA; Remote (USA); New York, NY; Mountain View, CA",
+      "location": "Member of Technical Staff, Evals, Handshake AI, San Francisco, CA; Remote (USA); New York, NY; Mountain View, CA",
       "url": "https://jobs.ashbyhq.com/handshake/ca392442-69eb-46f5-b367-37e43c832094",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2193,7 +2209,7 @@
     {
       "title": "Member of Technical Staff, Post-Training",
       "department": "General",
-      "location": "Member of Technical Staff, Post-Training, HAI Research, San Francisco, CA; Remote (USA); New York, NY; Mountain View, CA",
+      "location": "Member of Technical Staff, Post-Training, Handshake AI, San Francisco, CA; Remote (USA); New York, NY; Mountain View, CA",
       "url": "https://jobs.ashbyhq.com/handshake/5fd7dcf2-d2a2-4d82-bc8a-82d701768b43",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2249,7 +2265,7 @@
     {
       "title": "Senior Engagement Manager",
       "department": "General",
-      "location": "Senior Engagement Manager, HAI Delivery Ops, San Francisco, CA; New York, NY",
+      "location": "Senior Engagement Manager, Handshake AI, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/0768448c-677f-404f-bccc-7d1583e5ee10",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2423,25 +2439,9 @@
       "company_website": "https://joinhandshake.com"
     },
     {
-      "title": "Strategic Projects Lead",
-      "department": "General",
-      "location": "Strategic Projects Lead, HAI Delivery Ops, San Francisco, CA; New York, NY",
-      "url": "https://jobs.ashbyhq.com/handshake/c5753428-968f-4142-9dbc-49d419f0a020",
-      "company": "Handshake",
-      "company_website": "https://joinhandshake.com"
-    },
-    {
-      "title": "Strategic Projects Lead",
-      "department": "General",
-      "location": "Strategic Projects Lead, HAI Delivery Ops, Columbus, OH; New York, NY",
-      "url": "https://jobs.ashbyhq.com/handshake/533ef9ec-4536-42c9-b683-136af305f201",
-      "company": "Handshake",
-      "company_website": "https://joinhandshake.com"
-    },
-    {
       "title": "Strategic Projects Lead, Benchmarks",
       "department": "General",
-      "location": "Strategic Projects Lead, Benchmarks, HAI Delivery Ops, San Francisco, CA; New York, NY",
+      "location": "Strategic Projects Lead, Benchmarks, Handshake AI, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/7e52439a-ce4f-48f9-95ea-f263f248823b",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2449,15 +2449,31 @@
     {
       "title": "Strategic Projects Lead, Coding",
       "department": "General",
-      "location": "Strategic Projects Lead, Coding, HAI Delivery Ops, San Francisco, CA; New York, NY",
+      "location": "Strategic Projects Lead, Coding, Handshake AI, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/32793d99-af94-4966-bdb9-ab6866254e5b",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
+      "title": "Strategic Projects Lead, Generalists",
+      "department": "General",
+      "location": "Strategic Projects Lead, Generalists, Handshake AI, San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/handshake/c5753428-968f-4142-9dbc-49d419f0a020",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
+      "title": "Strategic Projects Lead, Generalists",
+      "department": "General",
+      "location": "Strategic Projects Lead, Generalists, Handshake AI, Columbus, OH",
+      "url": "https://jobs.ashbyhq.com/handshake/533ef9ec-4536-42c9-b683-136af305f201",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
     {
       "title": "Strategic Projects Lead, Professional",
       "department": "General",
-      "location": "Strategic Projects Lead, Professional, HAI Delivery Ops, San Francisco, CA; New York, NY",
+      "location": "Strategic Projects Lead, Professional, Handshake AI, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/f71d779c-a09b-402b-b928-0c46f8b15654",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2465,7 +2481,7 @@
     {
       "title": "Strategic Projects Lead, Safety",
       "department": "General",
-      "location": "Strategic Projects Lead, Safety, HAI Delivery Ops, Seattle, WA",
+      "location": "Strategic Projects Lead, Safety, Handshake AI, Seattle, WA",
       "url": "https://jobs.ashbyhq.com/handshake/9f946d08-5483-4ed7-9c29-27406ad4492f",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2473,7 +2489,7 @@
     {
       "title": "Strategic Projects Lead, Safety",
       "department": "General",
-      "location": "Strategic Projects Lead, Safety, HAI Delivery Ops, New York, NY",
+      "location": "Strategic Projects Lead, Safety, Handshake AI, New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/3fd38766-ddc7-4de8-b800-d72dec77a684",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2481,7 +2497,7 @@
     {
       "title": "Strategic Projects Lead, STEM",
       "department": "General",
-      "location": "Strategic Projects Lead, STEM, HAI Delivery Ops, San Francisco, CA; New York, NY",
+      "location": "Strategic Projects Lead, STEM, Handshake AI, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/09d15a6d-4eea-414b-91ca-3e2628a0b43d",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2533,14 +2549,6 @@
       "url": "mailto:hello@tangotango.net?subject=Careers",
       "company": "Hardline (acquired by Tango Tango)",
       "company_website": "https://tangotango.net"
-    },
-    {
-      "title": "Accounting Operations Manager",
-      "department": "Finance",
-      "location": "Distributed, \ud83c\uddfa\ud83c\uddf8 + \ud83c\udde8\ud83c\udde6 (US + Canada)",
-      "url": "https://job-boards.greenhouse.io/hatchcareers/jobs/4715275006",
-      "company": "Hatch Baby",
-      "company_website": "https://www.hatch.co"
     },
     {
       "title": "Finance Manager",
@@ -2650,7 +2658,7 @@
       "title": "Business Development Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4619515006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4718950006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2658,7 +2666,7 @@
       "title": "Business Development Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4718950006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4619515006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2738,7 +2746,7 @@
       "title": "Field Operations Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4701137006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2746,7 +2754,7 @@
       "title": "Field Operations Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4701137006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2763,6 +2771,14 @@
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4716231006",
+      "company": "Instawork",
+      "company_website": "https://www.instawork.com"
+    },
+    {
+      "title": "Finance Specialist",
+      "department": "Finance",
+      "location": "Bengaluru, Karnataka, India",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4654897006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -3161,16 +3177,16 @@
     {
       "title": "Customer Support Advocate, Employees",
       "department": "Customer Success",
-      "location": "Tampa, Florida",
-      "url": "https://boards.greenhouse.io/justworks/jobs/5891994?gh_jid=5891994",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/5803389?gh_jid=5803389",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
     {
       "title": "Customer Support Advocate, Employees",
       "department": "Customer Success",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/5803389?gh_jid=5803389",
+      "location": "Tampa, Florida",
+      "url": "https://boards.greenhouse.io/justworks/jobs/5891994?gh_jid=5891994",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3563,14 +3579,6 @@
       "department": "Legal & Compliance",
       "location": "Tampa, Florida",
       "url": "https://boards.greenhouse.io/justworks/jobs/8325517?gh_jid=8325517",
-      "company": "JustWorks",
-      "company_website": "https://www.justworks.com"
-    },
-    {
-      "title": "Senior Manager, Technology Strategy & Planning",
-      "department": "Product",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8022115?gh_jid=8022115",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -4887,6 +4895,14 @@
       "company_website": "https://www.sourcegraph.com"
     },
     {
+      "title": "Director, Revenue Enablement & Strategy [M4]",
+      "department": "Revenue",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6264747004",
+      "company": "Sourcegraph",
+      "company_website": "https://www.sourcegraph.com"
+    },
+    {
       "title": "Enterprise Account Executive, US [IC5]",
       "department": "Revenue",
       "location": "Remote",
@@ -4899,14 +4915,6 @@
       "department": "General",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/4621149004",
-      "company": "Sourcegraph",
-      "company_website": "https://www.sourcegraph.com"
-    },
-    {
-      "title": "Manager, Revenue Enablement & Strategy [M3]",
-      "department": "Revenue",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6264747004",
       "company": "Sourcegraph",
       "company_website": "https://www.sourcegraph.com"
     },
@@ -5015,7 +5023,7 @@
       "company_website": "https://www.usestable.com"
     },
     {
-      "title": "General ManagerStore ManagementBellflower, CA$102k\u2013$125k/yrFull-time8 days ago",
+      "title": "General ManagerStore ManagementBellflower, CA$102k\u2013$125k/yrFull-time9 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-31",
@@ -5063,7 +5071,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "District ManagerStore ManagementEuless, TX$130k/yrFull-time4 days ago",
+      "title": "District ManagerStore ManagementEuless, TX$130k/yrFull-time5 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/district-manager-3",
@@ -5111,7 +5119,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "Assistant General ManagerStore ManagementRedwood City, CA$79k\u2013$97k/yrFull-time7 days ago",
+      "title": "Assistant General ManagerStore ManagementRedwood City, CA$79k\u2013$97k/yrFull-time8 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/assistant-general-manager-32",
@@ -5383,14 +5391,6 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Data Engineer, Finance",
-      "department": "Engineering, Product, Design, and Marketing",
-      "location": "Hub - San Francisco",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4c9e87f9-6fa1-4969-90bf-1cab630a0275",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
       "title": "SEO & AEO Manager",
       "department": "Growth",
       "location": "Remote - United States",
@@ -5467,14 +5467,6 @@
       "department": "Growth",
       "location": "Remote - United States",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/f1b3c85a-add3-4b61-a8e1-8f73a3dee097",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
-      "title": "Data Engineer, Business Units - Go",
-      "department": "Engineering, Product, Design, and Marketing",
-      "location": "Hub - San Francisco",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525",
       "company": "Superhuman",
       "company_website": "https://superhuman.com"
     },
@@ -5603,6 +5595,14 @@
       "department": "G&A",
       "location": "Hub - San Francisco",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/68ed7dd4-16fe-43be-80cf-695e6942de6d",
+      "company": "Superhuman",
+      "company_website": "https://superhuman.com"
+    },
+    {
+      "title": "Financial Accountant (HGB)",
+      "department": "G&A",
+      "location": "Hub - Berlin",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/a1850229-5cd0-4841-bd91-131d1e13bcf8",
       "company": "Superhuman",
       "company_website": "https://superhuman.com"
     },
@@ -5755,6 +5755,14 @@
       "department": "Engineering, Product, Design, and Marketing",
       "location": "Remote - United States",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/d9ef04f0-edd6-49e7-8bc8-c061da5f84b3",
+      "company": "Superhuman",
+      "company_website": "https://superhuman.com"
+    },
+    {
+      "title": "Machine Learning Research Intern",
+      "department": "Engineering, Product, Design, and Marketing",
+      "location": "Hub - Toronto",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81",
       "company": "Superhuman",
       "company_website": "https://superhuman.com"
     },
@@ -6337,14 +6345,6 @@
     {
       "title": "Senior Accountant",
       "department": "AI- Native Services",
-      "location": "Georgia",
-      "url": "https://careers.workstream.us/?gh_jid=6292895004",
-      "company": "Workstream",
-      "company_website": "https://www.workstream.us"
-    },
-    {
-      "title": "Senior Accountant",
-      "department": "AI- Native Services",
       "location": "Texas",
       "url": "https://careers.workstream.us/?gh_jid=6292896004",
       "company": "Workstream",
@@ -6447,6 +6447,14 @@
       "company_website": "https://www.workstream.us"
     },
     {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Georgia",
+      "url": "https://careers.workstream.us/?gh_jid=6292895004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
       "title": "Senior Full Stack Engineer",
       "department": "Engineering",
       "location": "Lehi, Utah",
@@ -6481,16 +6489,16 @@
     {
       "title": "Senior Software Engineer",
       "department": "Engineering",
-      "location": "Shanghai",
-      "url": "https://careers.workstream.us/?gh_jid=6279364004",
+      "location": "Chengdu",
+      "url": "https://careers.workstream.us/?gh_jid=6279365004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
     {
       "title": "Senior Software Engineer",
       "department": "Engineering",
-      "location": "Chengdu",
-      "url": "https://careers.workstream.us/?gh_jid=6279365004",
+      "location": "Shanghai",
+      "url": "https://careers.workstream.us/?gh_jid=6279364004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
@@ -6515,14 +6523,6 @@
       "department": "Engineering",
       "location": "Vancouver, British Columbia, Canada",
       "url": "https://careers.workstream.us/?gh_jid=6204364004",
-      "company": "Workstream",
-      "company_website": "https://www.workstream.us"
-    },
-    {
-      "title": "Staff Software Engineer",
-      "department": "Engineering",
-      "location": "Singapore",
-      "url": "https://careers.workstream.us/?gh_jid=6279355004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
