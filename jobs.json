@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T04:53:46.541534+00:00",
-  "total_jobs": 769,
+  "generated_at": "2026-12-16T03:43:36.082387+00:00",
+  "total_jobs": 809,
   "total_companies": 90,
-  "companies_with_jobs": 49,
+  "companies_with_jobs": 51,
   "failed_companies": [
     {
       "name": "Acely.ai",
@@ -22,10 +22,6 @@
     },
     {
       "name": "Cabana",
-      "reason": "no jobs page found"
-    },
-    {
-      "name": "Cardinal",
       "reason": "no jobs page found"
     },
     {
@@ -187,38 +183,6 @@
       "company_website": "https://www.bounce.com"
     },
     {
-      "title": "Digital Designer (Contract)Remote (USA)View Position",
-      "department": "General",
-      "location": "Remote",
-      "url": "https://www.breef.com/careers/digital-designer-contract",
-      "company": "Breef",
-      "company_website": "https://www.breef.com"
-    },
-    {
-      "title": "Brand Relations Lead (SDR)Denver + Remote (USA)View Position",
-      "department": "General",
-      "location": "Denver",
-      "url": "https://www.breef.com/careers/brand-relations-lead",
-      "company": "Breef",
-      "company_website": "https://www.breef.com"
-    },
-    {
-      "title": "Senior Operations LeadDenver, COView Position",
-      "department": "General",
-      "location": "Denver",
-      "url": "https://www.breef.com/careers/senior-operations-lead",
-      "company": "Breef",
-      "company_website": "https://www.breef.com"
-    },
-    {
-      "title": "Senior Product Designer (Contract)Remote (Australia)View Position",
-      "department": "General",
-      "location": "Remote",
-      "url": "https://www.breef.com/careers/senior-product-designer-contract",
-      "company": "Breef",
-      "company_website": "https://www.breef.com"
-    },
-    {
       "title": "careers@breef.com",
       "department": "General",
       "location": "Not specified",
@@ -361,6 +325,62 @@
       "url": "https://job-boards.greenhouse.io/canopyworks/jobs/4512790009",
       "company": "Canopy",
       "company_website": "https://www.canopyworks.com"
+    },
+    {
+      "title": "Operations",
+      "department": "General",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/trycardinal-ai/jobs/Ub3nDv3-operations",
+      "company": "Cardinal",
+      "company_website": "https://trycardinal.ai"
+    },
+    {
+      "title": "Founding Growth Marketer",
+      "department": "General",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/trycardinal-ai/jobs/Rpl8NC0-founding-growth-marketer",
+      "company": "Cardinal",
+      "company_website": "https://trycardinal.ai"
+    },
+    {
+      "title": "Founding Customer Engineer",
+      "department": "General",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/trycardinal-ai/jobs/Po0pWFA-founding-customer-engineer",
+      "company": "Cardinal",
+      "company_website": "https://trycardinal.ai"
+    },
+    {
+      "title": "Founding Product Engineer",
+      "department": "General",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/trycardinal-ai/jobs/HwZIbQl-founding-product-engineer",
+      "company": "Cardinal",
+      "company_website": "https://trycardinal.ai"
+    },
+    {
+      "title": "Founding Design Engineer, Cardinal",
+      "department": "General",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/trycardinal-ai/jobs/Rkr4eov-founding-design-engineer-cardinal",
+      "company": "Cardinal",
+      "company_website": "https://trycardinal.ai"
+    },
+    {
+      "title": "Founding AE",
+      "department": "General",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/trycardinal-ai/jobs/OsZ1pMy-founding-ae",
+      "company": "Cardinal",
+      "company_website": "https://trycardinal.ai"
+    },
+    {
+      "title": "Founding Engineer",
+      "department": "General",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/trycardinal-ai/jobs/vLd6N4I-founding-engineer",
+      "company": "Cardinal",
+      "company_website": "https://trycardinal.ai"
     },
     {
       "title": "Practice managersEvery provider, facility and claim on one screen.",
@@ -583,14 +603,6 @@
       "department": "Engineering",
       "location": "United States",
       "url": "https://job-boards.greenhouse.io/courtyardinc/jobs/4459344009",
-      "company": "Courtyard",
-      "company_website": "https://courtyard.io"
-    },
-    {
-      "title": "Staff Data Engineer, ML Platform",
-      "department": "Engineering",
-      "location": "United States",
-      "url": "https://job-boards.greenhouse.io/courtyardinc/jobs/4357847009",
       "company": "Courtyard",
       "company_website": "https://courtyard.io"
     },
@@ -1835,6 +1847,14 @@
       "company_website": "https://www.glossgenius.com"
     },
     {
+      "title": "Lead Designer, Growth Marketing",
+      "department": "Creative",
+      "location": "NYC",
+      "url": "https://jobs.ashbyhq.com/geniusai/06052494-fd01-4d4a-b44a-1b1bac5f6db3",
+      "company": "Genius AI",
+      "company_website": "https://www.glossgenius.com"
+    },
+    {
       "title": "Software Engineer - All Levels",
       "department": "Engineering",
       "location": "San Francisco",
@@ -1931,7 +1951,7 @@
       "company_website": "https://www.glossgenius.com"
     },
     {
-      "title": "Paid Social Manager",
+      "title": "Growth Marketing Manager",
       "department": "Marketing",
       "location": "NYC",
       "url": "https://jobs.ashbyhq.com/geniusai/6e4a988b-85f3-46ab-bfe8-4e2a9e20ed29",
@@ -1959,6 +1979,30 @@
       "department": "General",
       "location": "Area Manager, HAI Delivery Ops, Seattle, WA",
       "url": "https://jobs.ashbyhq.com/handshake/00be9848-956e-4ebf-9564-b0954ff7b2c2",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
+      "title": "Data Partnerships Associate, Generalist",
+      "department": "General",
+      "location": "Data Partnerships Associate, Generalist, Engineering, Nashville, TN",
+      "url": "https://jobs.ashbyhq.com/handshake/73af3fd9-44fa-4e4a-83fa-f65ce7c018fc",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
+      "title": "Data Partnerships Associate, STEM / Engineering",
+      "department": "General",
+      "location": "Data Partnerships Associate, STEM / Engineering, Engineering, Nashville, TN",
+      "url": "https://jobs.ashbyhq.com/handshake/1c25fd27-fdc1-4ac4-97fe-5fc5264bfaca",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
+      "title": "Data Partnerships Lead - Embedded STEM",
+      "department": "General",
+      "location": "Data Partnerships Lead - Embedded STEM, Employer Revenue, San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/handshake/cc8ba5b3-9143-4e34-a3ab-4385e9fb7ee8",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
@@ -2067,18 +2111,18 @@
       "company_website": "https://joinhandshake.com"
     },
     {
-      "title": "Head of Business Operations",
+      "title": "GTM Engineer",
       "department": "General",
-      "location": "Head of Business Operations, Customer Success, San Francisco, CA; New York, NY",
-      "url": "https://jobs.ashbyhq.com/handshake/541a8ccf-6148-4762-a110-fb92066806d8",
+      "location": "GTM Engineer, Employer Revenue, San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/handshake/fe9f2b1d-8d8f-49d9-bebc-9268f4d9b5da",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
     {
-      "title": "HR Manager",
+      "title": "Head of Business Operations",
       "department": "General",
-      "location": "HR Manager, General & Administrative, India",
-      "url": "https://jobs.ashbyhq.com/handshake/2b95294a-2c55-4216-96df-2db25f2b939d",
+      "location": "Head of Business Operations, Customer Success, San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/handshake/541a8ccf-6148-4762-a110-fb92066806d8",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
@@ -2267,6 +2311,14 @@
       "company_website": "https://joinhandshake.com"
     },
     {
+      "title": "Senior Staff Software Engineer, Fellow Experience",
+      "department": "General",
+      "location": "Senior Staff Software Engineer, Fellow Experience, Engineering, San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/handshake/5e0ad7cf-cea6-416d-a40c-64014f40886a",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
       "title": "Software Engineer",
       "department": "General",
       "location": "Software Engineer, Engineering, Sofia, Bulgaria",
@@ -2293,7 +2345,7 @@
     {
       "title": "Sr Manager, GTM Engineering",
       "department": "General",
-      "location": "Sr Manager, GTM Engineering, Employer Revenue, San Francisco, CA",
+      "location": "Sr Manager, GTM Engineering, Employer Revenue, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/e268b973-f9b3-46b8-afe8-31254a430451",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
@@ -2427,6 +2479,14 @@
       "company_website": "https://joinhandshake.com"
     },
     {
+      "title": "Strategic Projects Lead, STEM",
+      "department": "General",
+      "location": "Strategic Projects Lead, STEM, HAI Delivery Ops, San Francisco, CA; New York, NY",
+      "url": "https://jobs.ashbyhq.com/handshake/09d15a6d-4eea-414b-91ca-3e2628a0b43d",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
       "title": "Support Specialist, Contract",
       "department": "General",
       "location": "Support Specialist, Contract, Global Support, Remote (USA)",
@@ -2547,14 +2607,6 @@
       "company_website": "https://www.hostie.ai"
     },
     {
-      "title": "Engineer",
-      "department": "General",
-      "location": "Not specified",
-      "url": "https://ats.rippling.com/hostie/jobs/d546e8cf-c7a1-4ddb-9797-68809e4ee1c7",
-      "company": "Hostie",
-      "company_website": "https://www.hostie.ai"
-    },
-    {
       "title": "Account Executive (San Francisco)",
       "department": "General",
       "location": "Not specified",
@@ -2598,7 +2650,7 @@
       "title": "Business Development Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4718950006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4619515006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2606,7 +2658,7 @@
       "title": "Business Development Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4619515006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4718950006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2686,7 +2738,7 @@
       "title": "Field Operations Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4701137006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2694,7 +2746,7 @@
       "title": "Field Operations Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4701137006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4625772006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2823,14 +2875,6 @@
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
       "url": "https://job-boards.greenhouse.io/instawork/jobs/4618554006",
-      "company": "Instawork",
-      "company_website": "https://www.instawork.com"
-    },
-    {
-      "title": "Product Operations Analyst",
-      "department": "Product Operations",
-      "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4350762006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -3107,14 +3151,6 @@
       "company_website": "https://www.justworks.com"
     },
     {
-      "title": "Customer Success Performance Insights Analyst",
-      "department": "Customer Success",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/7939420?gh_jid=7939420",
-      "company": "JustWorks",
-      "company_website": "https://www.justworks.com"
-    },
-    {
       "title": "Customer Support Advocate, Admins - Tampa",
       "department": "Customer Success",
       "location": "Tampa, Florida",
@@ -3125,16 +3161,16 @@
     {
       "title": "Customer Support Advocate, Employees",
       "department": "Customer Success",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/5803389?gh_jid=5803389",
+      "location": "Tampa, Florida",
+      "url": "https://boards.greenhouse.io/justworks/jobs/5891994?gh_jid=5891994",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
     {
       "title": "Customer Support Advocate, Employees",
       "department": "Customer Success",
-      "location": "Tampa, Florida",
-      "url": "https://boards.greenhouse.io/justworks/jobs/5891994?gh_jid=5891994",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/5803389?gh_jid=5803389",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3637,16 +3673,16 @@
     {
       "title": "Senior Software Engineer, Shared Services",
       "department": "Engineering",
-      "location": "Toronto, Canada",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8236879?gh_jid=8236879",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8236874?gh_jid=8236874",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
     {
       "title": "Senior Software Engineer, Shared Services",
       "department": "Engineering",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8236874?gh_jid=8236874",
+      "location": "Toronto, Canada",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8236879?gh_jid=8236879",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -4091,14 +4127,6 @@
       "company_website": "https://www.overflow.co"
     },
     {
-      "title": "Program Manager, Generosity University",
-      "department": "Partnerships",
-      "location": "Remote",
-      "url": "https://jobs.ashbyhq.com/overflow/355d9473-25ea-46cd-8199-645851552dcd",
-      "company": "Overflow",
-      "company_website": "https://www.overflow.co"
-    },
-    {
       "title": "Retention Specialist",
       "department": "Customer Success",
       "location": "Remote",
@@ -4183,14 +4211,6 @@
       "department": "Engineering, Product, and Design",
       "location": "Remote",
       "url": "https://jobs.ashbyhq.com/owner/e4940721-89fd-4859-9f50-f245f04086f8",
-      "company": "Owner",
-      "company_website": "https://www.owner.com"
-    },
-    {
-      "title": "Account Executive",
-      "department": "Revenue",
-      "location": "Toronto",
-      "url": "https://jobs.ashbyhq.com/owner/ced98e73-f1dd-4df3-8243-05103152a4af",
       "company": "Owner",
       "company_website": "https://www.owner.com"
     },
@@ -4299,26 +4319,10 @@
       "company_website": "https://www.owner.com"
     },
     {
-      "title": "Senior Financial Planning & Strategy Analyst",
-      "department": "G&A",
-      "location": "San Francisco",
-      "url": "https://jobs.ashbyhq.com/owner/4c107bd8-6fee-42e3-bb96-da267a7719b8",
-      "company": "Owner",
-      "company_website": "https://www.owner.com"
-    },
-    {
       "title": "Youtube Channel Manager",
       "department": "Marketing & Media",
       "location": "San Francisco",
       "url": "https://jobs.ashbyhq.com/owner/420e8c89-713e-4ea3-840d-e4f14fba1970",
-      "company": "Owner",
-      "company_website": "https://www.owner.com"
-    },
-    {
-      "title": "Senior Counsel, Product & AI",
-      "department": "G&A",
-      "location": "Remote - United States",
-      "url": "https://jobs.ashbyhq.com/owner/4f6f5b30-685b-4757-bda5-3be869379748",
       "company": "Owner",
       "company_website": "https://www.owner.com"
     },
@@ -4459,6 +4463,14 @@
       "company_website": "https://www.owner.com"
     },
     {
+      "title": "Director, Business Development",
+      "department": "Revenue",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/owner/0291593c-d068-434c-bacb-720a39c74ede",
+      "company": "Owner",
+      "company_website": "https://www.owner.com"
+    },
+    {
       "title": "Manager, Creator Partnerships & Influencer Growth",
       "department": "Marketing & Media",
       "location": "Remote - United States",
@@ -4533,7 +4545,7 @@
     {
       "title": "Manager, Sales Enablement (Account Executives)",
       "department": "Revenue",
-      "location": "Toronto",
+      "location": "Remote",
       "url": "https://jobs.ashbyhq.com/owner/db92feaa-67e1-4bcc-9bfa-fb7d1ef6d711",
       "company": "Owner",
       "company_website": "https://www.owner.com"
@@ -4543,6 +4555,22 @@
       "department": "G&A",
       "location": "Remote - United States",
       "url": "https://jobs.ashbyhq.com/owner/d629b715-a491-48a4-93f6-56ac64db13c3",
+      "company": "Owner",
+      "company_website": "https://www.owner.com"
+    },
+    {
+      "title": "Senior Manager, Account Based Marketing",
+      "department": "Marketing & Media",
+      "location": "Remote - United States",
+      "url": "https://jobs.ashbyhq.com/owner/f7c57ba7-393a-4a44-9fd7-9db1e48f7fff",
+      "company": "Owner",
+      "company_website": "https://www.owner.com"
+    },
+    {
+      "title": "Manager, Business Development (Expansion)",
+      "department": "Revenue",
+      "location": "Toronto",
+      "url": "https://jobs.ashbyhq.com/owner/a433dcaf-f49d-43e0-ac6e-a0d6a51d2bbc",
       "company": "Owner",
       "company_website": "https://www.owner.com"
     },
@@ -4753,6 +4781,14 @@
       "url": "https://job-boards.greenhouse.io/resortpass/jobs/5247191007",
       "company": "ResortPass",
       "company_website": "https://www.resortpass.com"
+    },
+    {
+      "title": "Field Sales Representative",
+      "department": "Revenue",
+      "location": "Houston, Texas",
+      "url": "https://jobs.ashbyhq.com/resq/e54f32fb-bda6-4266-9553-6b5c6e160fab",
+      "company": "ResQ",
+      "company_website": "https://www.getresq.com"
     },
     {
       "title": "Account Manager",
@@ -4979,7 +5015,7 @@
       "company_website": "https://www.usestable.com"
     },
     {
-      "title": "General ManagerStore ManagementBellflower, CA$102k\u2013$125k/yrFull-time7 days ago",
+      "title": "General ManagerStore ManagementBellflower, CA$102k\u2013$125k/yrFull-time8 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-31",
@@ -5027,7 +5063,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "District ManagerStore ManagementEuless, TX$130k/yrFull-time3 days ago",
+      "title": "District ManagerStore ManagementEuless, TX$130k/yrFull-time4 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/district-manager-3",
@@ -5075,7 +5111,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "Assistant General ManagerStore ManagementRedwood City, CA$79k\u2013$97k/yrFull-time6 days ago",
+      "title": "Assistant General ManagerStore ManagementRedwood City, CA$79k\u2013$97k/yrFull-time7 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/assistant-general-manager-32",
@@ -5275,14 +5311,6 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Software Engineer, Developer Experience (Full-Stack)",
-      "department": "Engineering, Product, Design, and Marketing",
-      "location": "Hub - Porto",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/3f99da1d-dd8b-4e62-bd2c-d2cb3d6fa5b9",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
       "title": "Software Engineer, Data Governance",
       "department": "Engineering, Product, Design, and Marketing",
       "location": "Hub - San Francisco",
@@ -5379,14 +5407,6 @@
       "company_website": "https://superhuman.com"
     },
     {
-      "title": "Customer Care Specialist",
-      "department": "Managed",
-      "location": "Remote - Ukraine",
-      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/fba47878-4502-48fe-9f8e-388516ab656e",
-      "company": "Superhuman",
-      "company_website": "https://superhuman.com"
-    },
-    {
       "title": "Group Manager, Brand Advertising",
       "department": "Growth",
       "location": "Remote - United States",
@@ -5429,7 +5449,7 @@
     {
       "title": "Senior Lifecycle Marketing Manager",
       "department": "Growth",
-      "location": "Hub - San Francisco",
+      "location": "Remote - United States",
       "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/58e42e51-c75e-4cc2-afaf-7cb4755deaa6",
       "company": "Superhuman",
       "company_website": "https://superhuman.com"
@@ -5723,6 +5743,22 @@
       "company_website": "https://superhuman.com"
     },
     {
+      "title": "Senior Product Designer, Go Enterprise Experiences",
+      "department": "Engineering, Product, Design, and Marketing",
+      "location": "Hub - San Francisco",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/cd4ddc4c-97c4-4f9d-a1b3-8ef14c4a89f9",
+      "company": "Superhuman",
+      "company_website": "https://superhuman.com"
+    },
+    {
+      "title": "Staff Brand Experience Designer",
+      "department": "Engineering, Product, Design, and Marketing",
+      "location": "Remote - United States",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/d9ef04f0-edd6-49e7-8bc8-c061da5f84b3",
+      "company": "Superhuman",
+      "company_website": "https://superhuman.com"
+    },
+    {
       "title": "Founding ML Engineer",
       "department": "Engineering",
       "location": "Weave HQ",
@@ -5851,26 +5887,34 @@
       "company_website": "https://workweave.dev"
     },
     {
-      "title": "Leaders",
+      "title": "ML Engineer",
       "department": "General",
-      "location": "Not specified",
-      "url": "https://willowvoice.com/leaders",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/willow/jobs/tsJOvo1-ml-engineer",
       "company": "Willow",
       "company_website": "https://willowvoice.com"
     },
     {
-      "title": "Developers",
+      "title": "Product Designer",
       "department": "General",
-      "location": "Not specified",
-      "url": "https://willowvoice.com/developers",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/willow/jobs/Gz2wN1L-product-designer",
       "company": "Willow",
       "company_website": "https://willowvoice.com"
     },
     {
-      "title": "LeaderboardSee where you rank on Willow",
+      "title": "Founding Account Executive",
       "department": "General",
-      "location": "Not specified",
-      "url": "https://willowvoice.com/leaderboard",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/willow/jobs/gfGtPor-founding-account-executive",
+      "company": "Willow",
+      "company_website": "https://willowvoice.com"
+    },
+    {
+      "title": "Founding Growth & Content Lead",
+      "department": "General",
+      "location": "San Francisco, CA",
+      "url": "https://www.ycombinator.com/companies/willow/jobs/BZLQByE-founding-growth-content-lead",
       "company": "Willow",
       "company_website": "https://willowvoice.com"
     },
@@ -6225,6 +6269,278 @@
       "url": "https://job-boards.greenhouse.io/wonderschool/jobs/7725029003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
+    },
+    {
+      "title": "Business Outreach Associate",
+      "department": "Special Projects",
+      "location": "Manila, Philippines",
+      "url": "https://careers.workstream.us/?gh_jid=6281617004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Customer Support Lead",
+      "department": "Customer Support",
+      "location": "Manila, Philippines",
+      "url": "https://careers.workstream.us/?gh_jid=6250324004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Field Sales Partnership",
+      "department": "Special Projects",
+      "location": "Manila, Philippines",
+      "url": "https://careers.workstream.us/?gh_jid=6281618004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "General Application",
+      "department": "GTM Engineering",
+      "location": "Workstream Hubs",
+      "url": "https://careers.workstream.us/?gh_jid=5710832004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Paid Video Contributor - Business Setting",
+      "department": "Special Projects",
+      "location": "Manila, Philippines",
+      "url": "https://careers.workstream.us/?gh_jid=6129446004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Partnership Lead",
+      "department": "Special Projects",
+      "location": "Manila, Philippines",
+      "url": "https://careers.workstream.us/?gh_jid=6281619004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Payroll Managed Services Specialist",
+      "department": "AI- Native Services",
+      "location": "Philippines",
+      "url": "https://careers.workstream.us/?gh_jid=6233039004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Tennesse",
+      "url": "https://careers.workstream.us/?gh_jid=6292911004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Georgia",
+      "url": "https://careers.workstream.us/?gh_jid=6292895004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Texas",
+      "url": "https://careers.workstream.us/?gh_jid=6292896004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Utah",
+      "url": "https://careers.workstream.us/?gh_jid=6292897004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Virginia",
+      "url": "https://careers.workstream.us/?gh_jid=6292898004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Washington",
+      "url": "https://careers.workstream.us/?gh_jid=6292899004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "South Carolina",
+      "url": "https://careers.workstream.us/?gh_jid=6292900004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Florida",
+      "url": "https://careers.workstream.us/?gh_jid=6292901004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Indiana",
+      "url": "https://careers.workstream.us/?gh_jid=6292902004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Kansas",
+      "url": "https://careers.workstream.us/?gh_jid=6292907004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Massachusetts",
+      "url": "https://careers.workstream.us/?gh_jid=6292908004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Michigan",
+      "url": "https://careers.workstream.us/?gh_jid=6292909004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "Missouri",
+      "url": "https://careers.workstream.us/?gh_jid=6292910004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "US - Remote",
+      "url": "https://careers.workstream.us/?gh_jid=6291112004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Accountant",
+      "department": "AI- Native Services",
+      "location": "California",
+      "url": "https://careers.workstream.us/?gh_jid=6292894004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Full Stack Engineer",
+      "department": "Engineering",
+      "location": "Lehi, Utah",
+      "url": "https://careers.workstream.us/?gh_jid=6239284004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Full Stack Engineer",
+      "department": "Engineering",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://careers.workstream.us/?gh_jid=6239301004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Product Manager",
+      "department": "Product",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://careers.workstream.us/?gh_jid=6255784004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Product Manager",
+      "department": "Product",
+      "location": "Lehi, Utah",
+      "url": "https://careers.workstream.us/?gh_jid=6260850004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "department": "Engineering",
+      "location": "Shanghai",
+      "url": "https://careers.workstream.us/?gh_jid=6279364004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Software Engineer",
+      "department": "Engineering",
+      "location": "Chengdu",
+      "url": "https://careers.workstream.us/?gh_jid=6279365004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Senior Software Solutions Engineer",
+      "department": "GTM Engineering",
+      "location": "Manila, Philippines",
+      "url": "https://careers.workstream.us/?gh_jid=6209137004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Staff Full Stack Engineer",
+      "department": "Engineering",
+      "location": "Lehi, Utah",
+      "url": "https://careers.workstream.us/?gh_jid=6204349004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Staff Full Stack Engineer",
+      "department": "Engineering",
+      "location": "Vancouver, British Columbia, Canada",
+      "url": "https://careers.workstream.us/?gh_jid=6204364004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Staff Software Engineer",
+      "department": "Engineering",
+      "location": "Singapore",
+      "url": "https://careers.workstream.us/?gh_jid=6279355004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Staff Software Engineer",
+      "department": "Engineering",
+      "location": "Shanghai and Chengdu",
+      "url": "https://careers.workstream.us/?gh_jid=6279354004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
+    },
+    {
+      "title": "Wearable Devices Engineer Intern",
+      "department": "Special Projects",
+      "location": "San Francisco, CA",
+      "url": "https://careers.workstream.us/?gh_jid=6268345004",
+      "company": "Workstream",
+      "company_website": "https://www.workstream.us"
     },
     {
       "title": "Senior AI EngineerVoice & Digital AIFull-TimeSan Francisco, CA (Hybrid)",
