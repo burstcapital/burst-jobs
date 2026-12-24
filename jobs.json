@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T15:47:48.675345+00:00",
-  "total_jobs": 826,
+  "generated_at": "2026-12-24T15:42:57.541648+00:00",
+  "total_jobs": 833,
   "total_companies": 90,
   "companies_with_jobs": 49,
   "failed_companies": [
@@ -1349,8 +1349,8 @@
     {
       "title": "Senior Applied ML/AI Scientist - Search",
       "department": "Algorithms & Data",
-      "location": "New York City, NY; San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8618124002?gh_jid=8618124002",
+      "location": "Kitchener-Waterloo, ON; Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8618151002?gh_jid=8618151002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1365,8 +1365,8 @@
     {
       "title": "Senior Applied ML/AI Scientist - Search",
       "department": "Algorithms & Data",
-      "location": "Kitchener-Waterloo, ON; Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8618151002?gh_jid=8618151002",
+      "location": "New York City, NY; San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8618124002?gh_jid=8618124002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1461,24 +1461,16 @@
     {
       "title": "Senior Security Engineer - Infrastructure Security",
       "department": "Security",
-      "location": "Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8974236002?gh_jid=8974236002",
-      "company": "Faire",
-      "company_website": "https://www.faire.com"
-    },
-    {
-      "title": "Senior Security Engineer - Infrastructure Security",
-      "department": "Security",
       "location": "San Francisco, CA",
       "url": "https://boards.greenhouse.io/faire/jobs/8974238002?gh_jid=8974238002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
-      "title": "Senior Software Engineer - Product Security",
+      "title": "Senior Security Engineer - Infrastructure Security",
       "department": "Security",
       "location": "Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8899843002?gh_jid=8899843002",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974236002?gh_jid=8974236002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1487,6 +1479,14 @@
       "department": "Security",
       "location": "San Francisco, CA",
       "url": "https://boards.greenhouse.io/faire/jobs/8959089002?gh_jid=8959089002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Senior Software Engineer - Product Security",
+      "department": "Security",
+      "location": "Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8899843002?gh_jid=8899843002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1503,6 +1503,14 @@
       "department": "Brand Partnerships",
       "location": "New York City, NY; San Francisco, CA",
       "url": "https://boards.greenhouse.io/faire/jobs/8872787002?gh_jid=8872787002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Sr. Program Manager",
+      "department": "Sales",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8999197002?gh_jid=8999197002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1613,16 +1621,24 @@
     {
       "title": "Staff Software Engineer - Product Security",
       "department": "Security",
-      "location": "Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
     {
       "title": "Staff Software Engineer - Product Security",
       "department": "Security",
-      "location": "San Francisco, CA",
-      "url": "https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002",
+      "location": "Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002",
+      "company": "Faire",
+      "company_website": "https://www.faire.com"
+    },
+    {
+      "title": "Staff Technical Program Manager - Security",
+      "department": "Security",
+      "location": "Toronto, ON",
+      "url": "https://boards.greenhouse.io/faire/jobs/8974243002?gh_jid=8974243002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1635,10 +1651,10 @@
       "company_website": "https://www.faire.com"
     },
     {
-      "title": "Staff Technical Program Manager - Security",
-      "department": "Security",
-      "location": "Toronto, ON",
-      "url": "https://boards.greenhouse.io/faire/jobs/8974243002?gh_jid=8974243002",
+      "title": "Strategic Finance Senior Associate",
+      "department": "Finance",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8999409002?gh_jid=8999409002",
       "company": "Faire",
       "company_website": "https://www.faire.com"
     },
@@ -1979,18 +1995,18 @@
       "company_website": "https://joinhandshake.com"
     },
     {
-      "title": "Data Partnerships Associate, Generalist",
+      "title": "Data Partnerships Associate",
       "department": "General",
-      "location": "Data Partnerships Associate, Generalist, Handshake AI, Nashville, TN",
-      "url": "https://jobs.ashbyhq.com/handshake/73af3fd9-44fa-4e4a-83fa-f65ce7c018fc",
+      "location": "Data Partnerships Associate, Handshake AI, Nashville, TN",
+      "url": "https://jobs.ashbyhq.com/handshake/1c25fd27-fdc1-4ac4-97fe-5fc5264bfaca",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
     {
-      "title": "Data Partnerships Associate, STEM / Engineering",
+      "title": "Data Partnerships Associate, Generalist",
       "department": "General",
-      "location": "Data Partnerships Associate, STEM / Engineering, Handshake AI, Nashville, TN",
-      "url": "https://jobs.ashbyhq.com/handshake/1c25fd27-fdc1-4ac4-97fe-5fc5264bfaca",
+      "location": "Data Partnerships Associate, Generalist, Handshake AI, Nashville, TN",
+      "url": "https://jobs.ashbyhq.com/handshake/73af3fd9-44fa-4e4a-83fa-f65ce7c018fc",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
@@ -2267,6 +2283,14 @@
       "company_website": "https://joinhandshake.com"
     },
     {
+      "title": "Senior Analytics Engineer",
+      "department": "General",
+      "location": "Senior Analytics Engineer, Handshake AI, San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/handshake/eb3b47f7-7277-41e2-a73f-bddcd14fbbaf",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
       "title": "Senior Data Analyst, Finance and Payments",
       "department": "General",
       "location": "Senior Data Analyst, Finance and Payments, Handshake AI, San Francisco, CA",
@@ -2375,6 +2399,14 @@
       "department": "General",
       "location": "Senior Strategic Projects Lead, SWAT, Handshake AI, San Francisco, CA; New York, NY",
       "url": "https://jobs.ashbyhq.com/handshake/79a0ae9f-2034-414c-b77b-273d2345fe7f",
+      "company": "Handshake",
+      "company_website": "https://joinhandshake.com"
+    },
+    {
+      "title": "Senior Technical Recruiter",
+      "department": "General",
+      "location": "Senior Technical Recruiter, Handshake AI, San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/handshake/46ad3399-2dce-4bce-926c-583a5aa7536e",
       "company": "Handshake",
       "company_website": "https://joinhandshake.com"
     },
@@ -2686,7 +2718,7 @@
       "title": "Business Development Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4619515006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4718950006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -2694,7 +2726,7 @@
       "title": "Business Development Executive",
       "department": "Robotics",
       "location": "Bengaluru, Karnataka, India",
-      "url": "https://job-boards.greenhouse.io/instawork/jobs/4718950006",
+      "url": "https://job-boards.greenhouse.io/instawork/jobs/4619515006",
       "company": "Instawork",
       "company_website": "https://www.instawork.com"
     },
@@ -3180,7 +3212,7 @@
     },
     {
       "title": "Associate, Ancillary Benefits",
-      "department": "Operations, Benefits",
+      "department": "Operations",
       "location": "New York, New York",
       "url": "https://boards.greenhouse.io/justworks/jobs/8278376?gh_jid=8278376",
       "company": "JustWorks",
@@ -3357,16 +3389,16 @@
     {
       "title": "International Specialist, Sales",
       "department": "Sales, International Products",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8507126?gh_jid=8507126",
+      "location": "Phoenix, Arizona",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8507131?gh_jid=8507131",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
     {
       "title": "International Specialist, Sales",
       "department": "Sales, International Products",
-      "location": "Phoenix, Arizona",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8507131?gh_jid=8507131",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8507126?gh_jid=8507126",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3429,14 +3461,6 @@
     {
       "title": "Manager, Payroll Operations",
       "department": "Operations, Payments & Tax",
-      "location": "Tampa, Florida",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8499487?gh_jid=8499487",
-      "company": "JustWorks",
-      "company_website": "https://www.justworks.com"
-    },
-    {
-      "title": "Manager, Payroll Operations",
-      "department": "Operations, Payments & Tax",
       "location": "New York, New York",
       "url": "https://boards.greenhouse.io/justworks/jobs/8494913?gh_jid=8494913",
       "company": "JustWorks",
@@ -3468,7 +3492,7 @@
     },
     {
       "title": "Project Manager, Financial Benefits",
-      "department": "Operations, Benefits",
+      "department": "Operations",
       "location": "Remote - U.S.A.",
       "url": "https://boards.greenhouse.io/justworks/jobs/8256848?gh_jid=8256848",
       "company": "JustWorks",
@@ -3515,6 +3539,14 @@
       "company_website": "https://www.justworks.com"
     },
     {
+      "title": "Senior Corporate Counsel",
+      "department": "Legal",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8512214?gh_jid=8512214",
+      "company": "JustWorks",
+      "company_website": "https://www.justworks.com"
+    },
+    {
       "title": "Senior Customer Support Systems Administrator",
       "department": "Operations, Benefits",
       "location": "Tampa, Florida",
@@ -3525,16 +3557,16 @@
     {
       "title": "Senior Customer Support Systems Administrator",
       "department": "Operations, Benefits",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8448110?gh_jid=8448110",
+      "location": "Phoenix, Arizona",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8474213?gh_jid=8474213",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
     {
       "title": "Senior Customer Support Systems Administrator",
       "department": "Operations, Benefits",
-      "location": "Phoenix, Arizona",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8474213?gh_jid=8474213",
+      "location": "New York, New York",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8448110?gh_jid=8448110",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3628,7 +3660,7 @@
     },
     {
       "title": "Senior Manager, Regulatory Compliance and Licensing",
-      "department": "Legal & Compliance",
+      "department": "Operations",
       "location": "New York, New York",
       "url": "https://boards.greenhouse.io/justworks/jobs/8257440?gh_jid=8257440",
       "company": "JustWorks",
@@ -3636,7 +3668,7 @@
     },
     {
       "title": "Senior Manager, Regulatory Compliance and Licensing",
-      "department": "Legal & Compliance",
+      "department": "Operations",
       "location": "Tampa, Florida",
       "url": "https://boards.greenhouse.io/justworks/jobs/8325517?gh_jid=8325517",
       "company": "JustWorks",
@@ -3659,26 +3691,10 @@
       "company_website": "https://www.justworks.com"
     },
     {
-      "title": "Senior People Business Partner",
-      "department": "People",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8282252?gh_jid=8282252",
-      "company": "JustWorks",
-      "company_website": "https://www.justworks.com"
-    },
-    {
       "title": "Senior Product Designer",
       "department": "Product Design",
       "location": "New York, New York",
       "url": "https://boards.greenhouse.io/justworks/jobs/7775643?gh_jid=7775643",
-      "company": "JustWorks",
-      "company_website": "https://www.justworks.com"
-    },
-    {
-      "title": "Senior Product Manager, Activation",
-      "department": "Product",
-      "location": "New York, New York",
-      "url": "https://boards.greenhouse.io/justworks/jobs/8356649?gh_jid=8356649",
       "company": "JustWorks",
       "company_website": "https://www.justworks.com"
     },
@@ -3780,7 +3796,7 @@
     },
     {
       "title": "Senior Strategy Operations Manager",
-      "department": "Operations, Payments & Tax",
+      "department": "Operations",
       "location": "New York, New York",
       "url": "https://boards.greenhouse.io/justworks/jobs/8325992?gh_jid=8325992",
       "company": "JustWorks",
@@ -3820,7 +3836,7 @@
     },
     {
       "title": "Team Lead, Financial Benefits - Retirement",
-      "department": "Operations, Benefits",
+      "department": "Operations",
       "location": "Remote - U.S.A.",
       "url": "https://boards.greenhouse.io/justworks/jobs/8334897?gh_jid=8334897",
       "company": "JustWorks",
@@ -3859,10 +3875,34 @@
       "company_website": "https://lattice.com"
     },
     {
+      "title": "Creative Director",
+      "department": "Marketing",
+      "location": "Remote",
+      "url": "https://lattice.com/job?gh_jid=8989537002",
+      "company": "Lattice",
+      "company_website": "https://lattice.com"
+    },
+    {
       "title": "GTM Engineer (Temporary)",
       "department": "Revenue Operations",
       "location": "Remote - US",
       "url": "https://lattice.com/job?gh_jid=8979936002",
+      "company": "Lattice",
+      "company_website": "https://lattice.com"
+    },
+    {
+      "title": "Head of Product Marketing",
+      "department": "Marketing",
+      "location": "Remote",
+      "url": "https://lattice.com/job?gh_jid=8984077002",
+      "company": "Lattice",
+      "company_website": "https://lattice.com"
+    },
+    {
+      "title": "Head of Revenue Marketing",
+      "department": "Marketing",
+      "location": "Remote - U.S.",
+      "url": "https://lattice.com/job?gh_jid=8995387002",
       "company": "Lattice",
       "company_website": "https://lattice.com"
     },
@@ -4303,6 +4343,14 @@
       "department": "Engineering, Product, and Design",
       "location": "Remote - United States or Canada",
       "url": "https://jobs.ashbyhq.com/owner/14876095-0e3c-485b-871a-bc8d0e316e9a",
+      "company": "Owner",
+      "company_website": "https://www.owner.com"
+    },
+    {
+      "title": "Customer Support Representative (Costa Rica)",
+      "department": "Customer Experience",
+      "location": "Remote - Costa Rica",
+      "url": "https://jobs.ashbyhq.com/owner/155984a8-2879-4f8b-b919-09de4c01e29d",
       "company": "Owner",
       "company_website": "https://www.owner.com"
     },
@@ -4867,14 +4915,6 @@
       "company_website": "https://www.getresq.com"
     },
     {
-      "title": "Strategic Partnership Manager",
-      "department": "Revenue",
-      "location": "New York, New York",
-      "url": "https://jobs.ashbyhq.com/resq/f210f2ab-931d-4201-b589-0316f3487720",
-      "company": "ResQ",
-      "company_website": "https://www.getresq.com"
-    },
-    {
       "title": "Personalized Growth PlanGrowth plans for managers & ICs",
       "department": "General",
       "location": "Not specified",
@@ -4975,6 +5015,14 @@
       "department": "Revenue",
       "location": "Remote",
       "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6237958004",
+      "company": "Sourcegraph",
+      "company_website": "https://www.sourcegraph.com"
+    },
+    {
+      "title": "Field Marketing Manager [IC3]",
+      "department": "Marketing",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/sourcegraph91/jobs/6304973004",
       "company": "Sourcegraph",
       "company_website": "https://www.sourcegraph.com"
     },
@@ -5083,7 +5131,7 @@
       "company_website": "https://www.usestable.com"
     },
     {
-      "title": "General ManagerStore ManagementBellflower, CA$103k\u2013$125k/yrFull-time16 days ago",
+      "title": "General ManagerStore ManagementBellflower, CA$103k\u2013$125k/yrFull-time17 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-31",
@@ -5131,7 +5179,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "District ManagerStore ManagementEuless, TX$130k/yrFull-time12 days ago",
+      "title": "District ManagerStore ManagementEuless, TX$130k/yrFull-time13 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/district-manager-3",
@@ -5139,7 +5187,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementHarbor City, CA$103k\u2013$125k/yrFull-time5 days ago",
+      "title": "General ManagerStore ManagementHarbor City, CA$103k\u2013$125k/yrFull-time6 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-35",
@@ -5171,7 +5219,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementMission Viejo, CA$103k\u2013$125k/yrFull-time9 days ago",
+      "title": "General ManagerStore ManagementMission Viejo, CA$103k\u2013$125k/yrFull-time10 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-33",
@@ -5179,7 +5227,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementMontclair, CA$103k\u2013$125k/yrFull-time1 day ago",
+      "title": "General ManagerStore ManagementMontclair, CA$103k\u2013$125k/yrFull-time2 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-37",
@@ -5187,7 +5235,7 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "General ManagerStore ManagementPalm Springs, CA$103k\u2013$125k/yrFull-time2 days ago",
+      "title": "General ManagerStore ManagementPalm Springs, CA$103k\u2013$125k/yrFull-time3 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/general-manager-36",
@@ -5211,10 +5259,18 @@
       "company_website": "https://www.stressfree.com"
     },
     {
-      "title": "Assistant General ManagerStore ManagementRedwood City, CA$79k\u2013$97k/yrFull-time15 days ago",
+      "title": "Assistant General ManagerStore ManagementRedwood City, CA$79k\u2013$97k/yrFull-time16 days ago",
       "department": "General",
       "location": "Not specified",
       "url": "https://careers.stressfree.com/assistant-general-manager-32",
+      "company": "Stress-Free Auto Care",
+      "company_website": "https://www.stressfree.com"
+    },
+    {
+      "title": "General ManagerStore ManagementRedwood City, CA$106k\u2013$130k/yrFull-timeabout 22 hours ago",
+      "department": "General",
+      "location": "Not specified",
+      "url": "https://careers.stressfree.com/general-manager-38",
       "company": "Stress-Free Auto Care",
       "company_website": "https://www.stressfree.com"
     },
@@ -6253,16 +6309,16 @@
     {
       "title": "Preschool & Daycare Substitute Teacher (Part-Time)",
       "department": "Wonderschool Substitutes (SubPool)",
-      "location": "Florence, Kentucky, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8238117003",
+      "location": "Fort Thomas, Kentucky, United States; Highland Heights, Kentucky, United States; Taylor Mill, Kentucky, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8238101003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
     {
       "title": "Preschool & Daycare Substitute Teacher (Part-Time)",
       "department": "Wonderschool Substitutes (SubPool)",
-      "location": "Fort Thomas, Kentucky, United States; Highland Heights, Kentucky, United States; Taylor Mill, Kentucky, United States",
-      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8238101003",
+      "location": "Florence, Kentucky, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8238117003",
       "company": "Wonderschool",
       "company_website": "https://www.wonderschool.com"
     },
@@ -6565,16 +6621,16 @@
     {
       "title": "Senior Product Manager",
       "department": "Product",
-      "location": "South Carolina",
-      "url": "https://careers.workstream.us/?gh_jid=6297276004",
+      "location": "Florida",
+      "url": "https://careers.workstream.us/?gh_jid=6297275004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
     {
       "title": "Senior Product Manager",
       "department": "Product",
-      "location": "Florida",
-      "url": "https://careers.workstream.us/?gh_jid=6297275004",
+      "location": "South Carolina",
+      "url": "https://careers.workstream.us/?gh_jid=6297276004",
       "company": "Workstream",
       "company_website": "https://www.workstream.us"
     },
